@@ -75,11 +75,44 @@
           {
             "type": "msg",
             "spkr": "arthur",
-            "msg": ""
+            "msg": "I'm afraid I couldn't tell you where we are. Haven't seen a single landmark outside."
           }
         ],
-        "When is the next stop?": "choice",
-        "Where can I find the conductor?": "choice"
+        "When is the next stop?": [
+          {
+            "type": "msg",
+            "spkr": "arthur",
+            "msg": "That's a ratjer good question."
+          },
+          {
+            "type": "msg",
+            "spkr": "arthur",
+            "msg": "They;ve been annoucning our arrival for quite some time now."
+          },
+          {
+            "type": "msg",
+            "spkr": "arthur",
+            "msg": "Yet here we are. Still moving."
+          }
+        ],
+        "Where can I find the conductor?": "choice",
+        "": [
+          {
+            "type": "msg",
+            "spkr": "arthur",
+            "msg": "I'd imagine somewhere toward the front of the train."
+          },
+          {
+            "type": "msg",
+            "spkr": "arthur",
+            "msg": "He might be able to explain what's going on"
+          },
+          {
+            "type": "msg",
+            "spkr": "arthur",
+            "msg": "If you find him, do let me know what he says."
+          }
+        ]
       }
     }
   ]
