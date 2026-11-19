@@ -172,6 +172,7 @@ type UpdateNode =
 }
 ```
 Note that every character in the game has a corresponding "`<character name>-state`" story state dictionary entry. Changing this will change which dialogue sequence is triggered the next time the player talks to them.
+
 *Example:*
 `res://resource/character/bob/dialogue.json`
 ```json
