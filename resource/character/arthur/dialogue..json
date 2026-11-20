@@ -96,8 +96,7 @@
             "msg": "Yet here we are. Still moving."
           }
         ],
-        "Where can I find the conductor?": "choice",
-        "": [
+        "Where can I find the conductor?": [
           {
             "type": "msg",
             "spkr": "arthur",
