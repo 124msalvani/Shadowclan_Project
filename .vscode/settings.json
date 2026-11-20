@@ -1,0 +1,8 @@
+{
+    "json.schemas": [
+        {
+            "fileMatch": [ "dialogue.json", "Dialogue.json" ],
+            "url": "./resource/json-schema/dialogue-schema.json"
+        }
+    ]
+}
