@@ -1,10 +1,5 @@
 {
-<<<<<<< Updated upstream
-  "": [
-=======
-  {
-    "first meeting": [
->>>>>>> Stashed changes
+  "first-meeting": [
     {
       "type": "narration",
       "msg": "You slowly open your eyes, finding yourself seated aboard an unfamiliar train."
@@ -36,10 +31,7 @@
     {
       "type": "msg",
       "spkr": "arthur",
-<<<<<<< Updated upstream
-=======
       "alias": "Old Man",
->>>>>>> Stashed changes
       "msg": "Can't say that you do. Arthur Whitmore. A pleasure."
     },
     {
@@ -91,12 +83,12 @@
           {
             "type": "msg",
             "spkr": "arthur",
-            "msg": "That's a ratjer good question."
+            "msg": "That's a rather good question."
           },
           {
             "type": "msg",
             "spkr": "arthur",
-            "msg": "They;ve been annoucning our arrival for quite some time now."
+            "msg": "They've been announcing our arrival for quite some time now."
           },
           {
             "type": "msg",
@@ -123,8 +115,6 @@
           }
         ]
       }
-<<<<<<< Updated upstream
-=======
     },
     {
       "type": "msg",
@@ -142,112 +132,108 @@
       "msg": "Think nothing of it."
     },
     {
-      "type":"udpate",
+      "type": "update",
       "key": "arthur-state",
-      "value":"waiting-for-ticket"
+      "value": "waiting-for-ticket"
     }
-    ],
-    "waiting-for-ticket": [
-      {
-        "type": "if".
-        "key": "got-ticket",
-        "value": "true",
-        "then":[
-          {
-            "type":"msg",
-            "spkr":"you",
-            "msg":"Arthur? I found something." 
-          },
-          {
-            "type":"msg",
-            "spkr":"arthur",
-            "msg":"Hm? What have you got there?"
-          },
-          {
-            "type":"msg",
-            "spkr":"you",
-            "msg":"A ticket. It was stuck between the seats."
-          },
-          {
-            "type": "msg",
-            "spkr" : "arthur",
-            "msg" : "Let me have a look."
-          },
-          {
-            "type": "msg",
-            "spkr" : "arthur",
-            "msg" : "Compartment 03..."
-          },
-          {
-            "type": "msg",
-            "spkr" : "you",
-            "msg" : "Does that mean something to you?"
-          },
-          {
-            "type": "msg",
-            "spkr" : "arthur",
-            "msg" : "Well, the numbered compartments are in the sleepr car, farther down the train."
-          },
-          {
-            "type": "msg",
-            "spkr" : "arthur",
-            "msg" : "Funny thing, though. I don't recall ever seeing anyone come out of that partiular compartment. "
-          },
-          {
-            "type": "msg",
-            "spkr" : "you",
-            "msg" : "Maybe whoever it belongs to is still inside."
-          },
-          {
-            "type": "msg",
-            "spkr" : "arthur",
-            "msg" : "Perhaps. Or perhaps they've gonme somewhere else."
-          },
-          {
-            "type": "msg",
-            "spkr" : "you",
-            "msg" :  "I think I'll go have a look."
-          },
-          {
-            "type": "msg",
-            "spkr" : "arthur",
-            "msg" :  "Might be worth your while."
-          },
-          {
-            "type":"msg",
-            "spkr":"Arthur",
-            "msg":"Just remember something, if you would." 
-          },
-          {
-            "type":"msg",
-            "spkr":"you",
-            "msg":"what's that?"
-          },
-          {
-            "type":"msg",
-            "spkr":"Arthur",
-            "msg":"Don't believe everything you hear on this train." 
-          },
-          {
-            "type":"msg",
-            "spkr":"you",
-            "msg":"What do you mean by that?"
-          },
-          {
-            "type":"msg",
-            "spkr":"Arthur",
-            "msg":"Oh, nothing in partcular. Just an old man's advice."
-          },
-          {
-            "type": "update"
-            "key": "arthur-state",
-            "value":"waiting-for-photo"
-          }
-
-
-
-      }
->>>>>>> Stashed changes
+  ],
+  "waiting-for-ticket": [
+    {
+      "type": "if",
+      "key": "got-ticket",
+      "value": "true",
+      "then": [
+        {
+          "type": "msg",
+          "spkr": "you",
+          "msg": "Arthur? I found something."
+        },
+        {
+          "type": "msg",
+          "spkr": "arthur",
+          "msg": "Hm? What have you got there?"
+        },
+        {
+          "type": "msg",
+          "spkr": "you",
+          "msg": "A ticket. It was stuck between the seats."
+        },
+        {
+          "type": "msg",
+          "spkr": "arthur",
+          "msg": "Let me have a look."
+        },
+        {
+          "type": "msg",
+          "spkr": "arthur",
+          "msg": "Compartment 03..."
+        },
+        {
+          "type": "msg",
+          "spkr": "you",
+          "msg": "Does that mean something to you?"
+        },
+        {
+          "type": "msg",
+          "spkr": "arthur",
+          "msg": "Well, the numbered compartments are in the sleepr car, farther down the train."
+        },
+        {
+          "type": "msg",
+          "spkr": "arthur",
+          "msg": "Funny thing, though. I don't recall ever seeing anyone come out of that partiular compartment. "
+        },
+        {
+          "type": "msg",
+          "spkr": "you",
+          "msg": "Maybe whoever it belongs to is still inside."
+        },
+        {
+          "type": "msg",
+          "spkr": "arthur",
+          "msg": "Perhaps. Or perhaps they've gonme somewhere else."
+        },
+        {
+          "type": "msg",
+          "spkr": "you",
+          "msg": "I think I'll go have a look."
+        },
+        {
+          "type": "msg",
+          "spkr": "arthur",
+          "msg": "Might be worth your while."
+        },
+        {
+          "type": "msg",
+          "spkr": "Arthur",
+          "msg": "Just remember something, if you would."
+        },
+        {
+          "type": "msg",
+          "spkr": "you",
+          "msg": "what's that?"
+        },
+        {
+          "type": "msg",
+          "spkr": "Arthur",
+          "msg": "Don't believe everything you hear on this train."
+        },
+        {
+          "type": "msg",
+          "spkr": "you",
+          "msg": "What do you mean by that?"
+        },
+        {
+          "type": "msg",
+          "spkr": "Arthur",
+          "msg": "Oh, nothing in partcular. Just an old man's advice."
+        },
+        {
+          "type": "update",
+          "key": "arthur-state",
+          "value": "waiting-for-photo"
+        }
+      ]
     }
   ]
 }
