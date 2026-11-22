@@ -175,7 +175,7 @@
 				{
 					"type": "msg",
 					"spkr": "arthur",
-					"msg": "Well, the numbered compartments are in the sleepr car, farther down the train."
+					"msg": "Well, the numbered compartments are in the sleeper car, farther down the train."
 				},
 				{
 					"type": "msg",
@@ -190,7 +190,7 @@
 				{
 					"type": "msg",
 					"spkr": "arthur",
-					"msg": "Perhaps. Or perhaps they've gonme somewhere else."
+					"msg": "Perhaps. Or perhaps they've gone somewhere else."
 				},
 				{
 					"type": "msg",
@@ -225,12 +225,150 @@
 				{
 					"type": "msg",
 					"spkr": "Arthur",
-					"msg": "Oh, nothing in partcular. Just an old man's advice."
+					"msg": "Oh, nothing in particular. Just an old man's advice."
 				},
 				{
 					"type": "update",
 					"key": "arthur-state",
 					"value": "waiting-for-photo"
+				}
+			],
+			"else": [
+				{
+					"type":"msg",
+					"spkr": "arthur",
+					"msg": "Still looking around, are you?" 
+				},
+				{
+					"type":"msg",
+					"spkr": "you",
+					"msg": "I was hoping something might jog my memory."
+				},
+				{
+					"type":"msg",
+					"spkr": "arthur",
+					"msg": "Take your time. No sense rushing when we haven't even reached the next station."
+				}
+			]
+		}
+	],
+	"waiting-for-photo": [
+		{
+			"type": "if",
+			"key": "got-photograph",
+			"value": "true",
+			"then": [
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "Arthur, I found something else."
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "Oh? What is it this time?"
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "A photograph. Do you recognize anyone in it?" 
+				},
+				{ 
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "Let me have a look..."
+				},
+				{
+					"type": "narration",
+					"msg": "Arthur studies the photograph for a moment."
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "Well, I'll be..."	
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "What? Do you recognize something?"
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": " I recognize you."
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "Me?"
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "Yes. I remember seeing you before you woke up."
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "Why didn't you say anything earlier?"
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "I didn't realize you couldn't remember. You seemed perfectly fine when I first saw you."
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "Where did you see me?"
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "Near the sleeper compartments, if I remember correctly."
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "Compartment 03?"
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "That would explain why the ticket caught my attention."
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "I think I need to speak to the conductor."
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "I think that might be a good idea."
+				},
+				{
+					"type": "update",
+					"key": "arthur-state",
+					"value": "final-interaction"
+				}
+			], 
+			"else": [
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "Have you discovered anything interesting?" 
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "Not much so far."
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "Well, keep looking. Something might turn up."
+				
 				}
 			]
 		}
