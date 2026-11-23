@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://mqy0pnj7bh3n"]
+
+[ext_resource type="Texture2D" uid="uid://bxdflv0ahbq8k" path="res://resource/graphic/cabin-one-bg.png" id="1_wtcfe"]
+[ext_resource type="Script" uid="uid://cv20q3ad8btir" path="res://script/CameraController.cs" id="2_0e48y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
+size = Vector2(54.3974, 25.895767)
+
+[node name="Gym" type="Node2D" unique_id=1741983676]
+
+[node name="Background Collider" type="Area2D" parent="." unique_id=2013841706]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Background Collider" unique_id=300607565]
+position = Vector2(839.9998, 402.49982)
+scale = Vector2(30.699995, 30.699995)
+shape = SubResource("RectangleShape2D_lm58m")
+
+[node name="CabinOneBg" type="Sprite2D" parent="." unique_id=1253782757]
+position = Vector2(841.625, 400.715)
+scale = Vector2(5, 5)
+texture = ExtResource("1_wtcfe")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=231939170]
+position = Vector2(841.605, 457.09)
+script = ExtResource("2_0e48y")

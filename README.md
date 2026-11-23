@@ -5,17 +5,17 @@ Table of contents:
 - [Filesystem Layout](#filesystem-layout)
 - [JSON Documentation](#json-documentation)
   - [JSON Types](#json-types)
-    - [DialogueNode](#dialoguenode)
-    - [MessageNode](#messagenode)
-    - [NarrationNode](#narrationnode)
-    - [ChoiceNode](#choicenode)
-    - [UpdateNode](#updatenode)
-    - [IfNode](#ifnode)
+	- [DialogueNode](#dialoguenode)
+	- [MessageNode](#messagenode)
+	- [NarrationNode](#narrationnode)
+	- [ChoiceNode](#choicenode)
+	- [UpdateNode](#updatenode)
+	- [IfNode](#ifnode)
   - [JSON Files](#json-files)
-    - [profile.json](#profilejson)
-    - [dialogue.json](#dialoguejson)
-    - [item.json](#itemjson)
-    - [story.json](#storyjson)
+	- [profile.json](#profilejson)
+	- [dialogue.json](#dialoguejson)
+	- [item.json](#itemjson)
+	- [story.json](#storyjson)
 
 # Filesystem Layout
 ```sh
@@ -23,22 +23,22 @@ Table of contents:
 ├── scene          # .tscn files
 ├── script         # .cs source code
 └── resource/      # game assets
-    ├── story.json     # story state initializer
-    ├── character/
-    │   ├── bob/
-    │   │   ├── portrait.png   # character portrait used in speech
-    │   │   ├── profile.json   # information about the character (might fold into dialogue.json)
-    │   │   └── dialogue.json  # character's dialogue array
+	├── story.json     # story state initializer
+	├── character/
+	│   ├── bob/
+	│   │   ├── portrait.png   # character portrait used in speech
+	│   │   ├── profile.json   # information about the character (might fold into dialogue.json)
+	│   │   └── dialogue.json  # character's dialogue array
     │   └── alice/
     │       └── ...
     ├── item/
     │   └── doohickey/
     │       ├── portrait.png  # image of the item
     │       └── item.json     # information about the item (pickup text, description)
-    └── graphic/              # sprites,etc. that don't need to be loaded in by code
-        ├── cabin-1-background.png
-        ├── door.png
-        └── ...
+	└── graphic/              # sprites,etc. that don't need to be loaded in by code
+		├── cabin-1-background.png
+		├── door.png
+		└── ...
 ```
 *(Layout made with [tree.nathanfriend.com](https://tree.nathanfriend.com))*
 
@@ -53,11 +53,11 @@ Table of contents:
 
 ```ts
 type DialogueNode
-    = MessageNode
-    | NarrationNode
-    | ChoiceNode
-    | UpdateNode
-    | IfNode ;
+	= MessageNode
+	| NarrationNode
+	| ChoiceNode
+	| UpdateNode
+	| IfNode ;
 ```
 
 ### MessageNode
@@ -68,10 +68,10 @@ type DialogueNode
 ```ts
 type MessageNode =
 {
-    Type: "msg",
-    Spkr: string,   // Character ID of the person saying the message.
-    Alias?: string, // [OPTIONAL] If this field is present, display
-                    // this instead of the character's name.
+	Type: "msg",
+	Spkr: string,   // Character ID of the person saying the message.
+	Alias?: string, // [OPTIONAL] If this field is present, display
+					// this instead of the character's name.
     Msg: string     // BBCode* content of the message.
 }
 ```
@@ -83,7 +83,7 @@ type MessageNode =
     "type": "msg",
     "spkr": "arthur",
     "alias": "Old Man",
-    "msg": "Ah, you're finally awake. I was beginning to wonder if you'd sleep through the entire journey."
+	"msg": "Ah, you're finally awake. I was beginning to wonder if you'd sleep through the entire journey."
 }
 ```
 
@@ -157,18 +157,18 @@ type ChoiceNode =
 ```ts
 type UpdateNode =
 {
-    Type: "update",
-    Key: string,  // Key to set.
-    Value: string // Value to set the key to. Always a string, even if true/false.
+	Type: "update",
+	Key: string,  // Key to set.
+	Value: string // Value to set the key to. Always a string, even if true/false.
 }
 ```
 
 *Example:*
 ```json
 {
-    "type": "update",
-    "key": "talked-to-creature",
-    "value": "true"
+	"type": "update",
+	"key": "talked-to-creature",
+	"value": "true"
 }
 ```
 Note that every character in the game has a corresponding "`<character name>-state`" story state dictionary entry. Changing this will change which dialogue sequence is triggered the next time the player talks to them.
@@ -177,23 +177,23 @@ Note that every character in the game has a corresponding "`<character name>-sta
 `res://resource/character/bob/dialogue.json`
 ```json
 {
-    // this will run the first time you talk to Bob:
-    "first-meeting": [
-        {
-            /* ... */
-        },
-        {
-            "type": "update",
-            "key": "bob-state",
-            "value": "already-met"
-        }
-    ],
-    // this will run the next time you talk to him, since you set his state in the UpdateNode.
-    "already-met": [
-        {
-            /* ... */
-        },
-    ]
+	// this will run the first time you talk to Bob:
+	"first-meeting": [
+		{
+			/* ... */
+		},
+		{
+			"type": "update",
+			"key": "bob-state",
+			"value": "already-met"
+		}
+	],
+	// this will run the next time you talk to him, since you set his state in the UpdateNode.
+	"already-met": [
+		{
+			/* ... */
+		},
+	]
 }
 ```
 
@@ -205,37 +205,37 @@ The `IfNode` is used to conditionally run `DialogueNode`s.
 ```ts
 type IfNode =
 {
-    Type: "if",
-    Key: string           // Key to check.
-    Value: string         // Value that the key must equal in order for the condition to run.
-    Then:  DialogueNode[] // Dialogue sequence to run if the condition is true.
-    Else?: DialogueNode[] // [OPTIONAL] Dialogue sequence to run if the condition is false.
+	Type: "if",
+	Key: string           // Key to check.
+	Value: string         // Value that the key must equal in order for the condition to run.
+	Then:  DialogueNode[] // Dialogue sequence to run if the condition is true.
+	Else?: DialogueNode[] // [OPTIONAL] Dialogue sequence to run if the condition is false.
 }
 ```
 
 *Example:*
 ```json
 {
-    "type": "if",
-    "key": "bob-state",
-    "value": "already-met",
-    "then": [
-        {
-            "type": "msg",
-            "spkr": "alice",
-            "msg": "So you talked to Bob?"
-        },
-        {
-            /* ... */
-        }
-    ],
-    "else": [
-        {
-            "type": "msg",
-            "spkr": "alice",
-            "msg": "I can't help you. Go ask Bob."
-        }
-    ]
+	"type": "if",
+	"key": "bob-state",
+	"value": "already-met",
+	"then": [
+		{
+			"type": "msg",
+			"spkr": "alice",
+			"msg": "So you talked to Bob?"
+		},
+		{
+			/* ... */
+		}
+	],
+	"else": [
+		{
+			"type": "msg",
+			"spkr": "alice",
+			"msg": "I can't help you. Go ask Bob."
+		}
+	]
 }
 ```
 
@@ -250,13 +250,13 @@ Note that every item in the game has a corresponding "`got-<item name>`" story s
     "then": [
         {
             /* ... */
-            "msg": "You're welcome aboard, sonny!"
+			"msg": "You're welcome aboard, sonny!"
         }
     ],
-    "else": [
+	"else": [
         {
             /* ... */
-            "msg": "No ticket? Get out of my sight!"
+			"msg": "No ticket? Get out of my sight!"
         }
     ]
 }
@@ -283,8 +283,8 @@ type CharacterProfile =
 `res://resource/character/bob/profile.json`
 ```json
 {
-    "name": "bob",
-    "initial-state": "first-greeting"
+	"name": "bob",
+	"initial-state": "first-greeting"
 }
 ```
 
@@ -301,7 +301,7 @@ type CharacterDialogue = {
 `res://resource/character/bob/dialogue.json`
 ```json
 {
-    "first-greeting": [
+	"first-greeting": [
         {
             /* ... */
         },
@@ -309,7 +309,7 @@ type CharacterDialogue = {
             /* ... */
         }
     ],
-    "already-met": [
+	"already-met": [
         {
             /* ... */
         },
@@ -317,12 +317,12 @@ type CharacterDialogue = {
             /* ... */
         }
     ],
-    "offended": [
+	"offended": [
         {
             /* ... */
         }
     ],
-    "pleased": [
+	"pleased": [
         {
             /* ... */
         }
@@ -346,16 +346,16 @@ type Item =
 `res://resource/item/doohickey/item.json`
 ```json
 {
-    "name": "Doohickey",
-    "desc": "Some kind of... It's hard to tell, honestly.",
+	"name": "Doohickey",
+	"desc": "Some kind of... It's hard to tell, honestly.",
     "pickup": [
         {
             "type": "narration",
-            "msg": "Laying on the seat is some kind of... Well, it's sort of..."
+			"msg": "Laying on the seat is some kind of... Well, it's sort of..."
         },
         {
-            "type": "narration",
-            "msg": "You're not sure what it is, but you pick it up."
+			"type": "narration",
+			"msg": "You're not sure what it is, but you pick it up."
         }
     ]
 }
