@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cxb7yovk0p4p1"]
+
+[ext_resource type="Theme" uid="uid://b4fsn5dritrp2" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_ucdm4"]
+
+[node name="DialogueInterface" type="Control" unique_id=574923180]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_ucdm4")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=2007746825]
+layout_mode = 0
+offset_right = 325.0
+offset_bottom = 147.0
+region_rect = Rect2(34.577286, 0, 66.53011, 31.799995)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1582374178]
+layout_mode = 0
+offset_right = 334.0
+offset_bottom = 144.0
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_right = 48
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=416315421]
+layout_mode = 2
+vertical_alignment = 1
