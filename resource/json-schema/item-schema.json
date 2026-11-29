@@ -9,7 +9,11 @@
             "type": "string",
             "description": "Item name to display ingame."
         },
+<<<<<<< HEAD
         "description": {
+=======
+        "desc": {
+>>>>>>> a09e0de (add remaining json file schemas)
             "type": "string",
             "description": "Brief description of the item to show on mouseover."
         },
