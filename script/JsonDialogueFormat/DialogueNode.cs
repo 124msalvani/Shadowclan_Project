@@ -1,6 +1,7 @@
 /// File:       DialogueNode.cs
 /// Author:     Willow Buckley
-/// Version:    1
+/// Version:    2
+/// Changes:    Add static constructors FromJSONArray and FromJSONObject
 /// Modified:   2026.11.29
 /// Course:     CPSC 240
 /// Instructor: Professor Jacklitsch
@@ -20,6 +21,8 @@
 
 using System;
 using System.Collections.Generic;
+using System.Text.Json.Nodes;
+using Godot;
 
 public abstract record DialogueNode
 {
@@ -63,7 +66,6 @@ public abstract record DialogueNode
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
         ) => narration(this);
-
     }
 
     public sealed record ChoiceNode(
@@ -77,7 +79,6 @@ public abstract record DialogueNode
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
         ) => choice(this);
-
     }
 
     public sealed record UpdateNode(
@@ -92,7 +93,6 @@ public abstract record DialogueNode
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
         ) => update(this);
-
     }
 
     public sealed record IfNode(
@@ -109,6 +109,56 @@ public abstract record DialogueNode
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
         ) => if_(this);
-
     }
+
+    public static DialogueNode[] FromJSONArray(JsonArray array)
+    {
+        List<DialogueNode> list = [];
+        foreach (JsonNode node in array)
+            list.Add(FromJSONObject(node.AsObject()));
+        return list.ToArray();
+    }
+
+    public static DialogueNode FromJSONObject(JsonObject obj)
+    {
+        string type = obj["type"].GetValue<string>();
+        switch (type)
+        {
+            case "msg":
+                return new MessageNode(
+                    obj["spkr"].GetValue<string>(),
+                    obj["msg"].GetValue<string>(),
+                    obj["alias"]?.GetValue<string>());
+
+            case "narration":
+                return new NarrationNode(
+                    obj["msg"].GetValue<string>());
+
+            case "update":
+                return new UpdateNode(
+                    obj["key"].GetValue<string>(),
+                    obj["value"].GetValue<string>());
+
+            case "choice":
+                Dictionary<string, DialogueNode[]> opts = [];
+                foreach (var (key, value) in obj)
+                    opts.Add(key, FromJSONArray(value.AsArray()));
+                return new ChoiceNode(opts);
+
+            case "if":
+                JsonArray elseArray = obj["else"]?.AsArray();
+                DialogueNode[] else_ = null;
+                if (elseArray is not null)
+                    else_ = FromJSONArray(elseArray);
+                return new IfNode(
+                    obj["key"].GetValue<string>(),
+                    obj["value"].GetValue<string>(),
+                    FromJSONArray(obj["then"].AsArray()),
+                    else_);
+
+            default:
+                throw new Exception($"Invalid DialogueNode type \"{type}\"");
+        }
+    }
+
 }
