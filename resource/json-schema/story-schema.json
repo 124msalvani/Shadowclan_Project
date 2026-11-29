@@ -1,0 +1,10 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "story-schema",
+    "title": "Terminus story intitialization file",
+    "description": "File containing the initial values of every non-character-or-item-related variable in the story state dictionary",
+    "type": "object",
+    "additionalProperties": {
+        "type": "string"
+    }
+}
