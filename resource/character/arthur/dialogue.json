@@ -1,18 +1,6 @@
 {
 	"first-meeting": [
 		{
-			"type": "narration",
-			"msg": "You slowly open your eyes, finding yourself seated aboard an unfamiliar train."
-		},
-		{
-			"type": "narration",
-			"msg": "[i]Attention passengers. We will be arriving at our destination shortly.[/i]"
-		},
-		{
-			"type": "narration",
-			"msg": "[i]Thank you for traveling with us.[/i]"
-		},
-		{
 			"type": "msg",
 			"spkr": "you",
 			"msg": "What...? Where am I...?"
