@@ -1,0 +1,17 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "character-profile-schema",
+    "title": "Terminus character profile file",
+    "description": "File containing information about a character",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "Full name to display in the character's dialogue box."
+        },
+        "initial-state": {
+            "type": "string",
+            "description": "Character's initial story state."
+        }
+    }
+}

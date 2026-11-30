@@ -1,0 +1,29 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "item-schema",
+    "title": "Terminus item file",
+    "description": "File containing information about an item",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "Item name to display ingame."
+        },
+<<<<<<< HEAD
+        "description": {
+=======
+        "desc": {
+>>>>>>> a09e0de (add remaining json file schemas)
+            "type": "string",
+            "description": "Brief description of the item to show on mouseover."
+        },
+        "pickup": {
+            "type": "array",
+            "description": "Dialogue to display when the player picks up the item.",
+            "minItems": 1,
+            "items": {
+                "$ref": "dialogue-node-schema.json#"
+            }
+        }
+    }
+}

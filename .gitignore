@@ -3,3 +3,5 @@
 /android/
 .vs/
 git rm -r --cached .vs
+# visual studio cache
+.vs/

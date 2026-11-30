@@ -1,0 +1,15 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "dialogue-schema",
+    "title": "Terminus character dialogue file",
+    "description": "File containing all of a character's dialogue, each sequence stored with its corresponding character-state",
+    "type": "object",
+    "minProperties": 1,
+    "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+            "$ref": "dialogue-node-schema.json#"
+        }
+    }
+}

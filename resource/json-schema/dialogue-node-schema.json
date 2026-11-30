@@ -1,0 +1,115 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "dialogue-node-schema",
+    "$defs": {
+        "MessageNode": {
+            "type": "object",
+            "description": "A single dialogue box in which a character is speaking.",
+            "properties": {
+                "type": { "const": "msg" },
+                "spkr": {
+                    "type": "string",
+                    "description": "Character ID of the person saying the message."
+                },
+                "alias": {
+                    "type": "string",
+                    "description": "If this field is present, display this instead of the character's name."
+                },
+                "msg": {
+                    "type": "string",
+                    "description": "BBCode content of the message."
+                }
+            },
+            "required": [ "type", "spkr", "msg" ],
+            "additionalProperties": false
+        },
+        "NarrationNode": {
+            "type": "object",
+            "description": "Very similar to a MessageNode but has no speaker.",
+            "properties": {
+                "type": { "const": "narration" },
+                "msg": {
+                    "type": "string",
+                    "description": "BBCode content of the message"
+                }
+            },
+            "required": [ "type", "msg" ],
+            "additionalProperties": false
+        },
+        "ChoiceNode": {
+            "type": "object",
+            "description": "Represents a dialogue choice, with resulting dialogue for each choice.",
+            "properties": {
+                "type": { "const": "choice" },
+                "opts": {
+                    "type": "object",
+                    "description": "Kay-value mapping of possible dialogue choices to their outcomes",
+                    "minProperties": 2,
+                    "maxProperties": 3,
+                    "additionalProperties": {
+                        "type": "array",
+                        "items": { "$ref": "#/$defs/DialogueNode" },
+                        "minItems": 1
+                    }
+                }
+            },
+            "required": [ "type", "opts" ],
+            "additionalProperties": false
+        },
+        "UpdateNode": {
+            "type": "object",
+            "description": "Sets a key's value in the story state dictionary.",
+            "properties": {
+                "type": { "const": "update" },
+                "key": {
+                    "type": "string",
+                    "description": "Key to set."
+                },
+                "value": {
+                    "type": "string",
+                    "description": "Value to set the key to. Always a string, even if true/false."
+                }
+            },
+            "required": [ "key", "value" ],
+            "additionalProperties": false
+        },
+        "IfNode": {
+            "type": "object",
+            "properties": {
+                "type": { "const": "if" },
+                "key": {
+                    "type": "string",
+                    "description": "Key to check."
+                },
+                "value": {
+                    "type": "string",
+                    "description": "Value that the key must equal in order for the condition to run."
+                },
+                "then": {
+                    "type": "array",
+                    "description": "Dialogue sequence to run if the condition is true.",
+                    "items": { "$ref": "#/$defs/DialogueNode" },
+                    "minItems": 1
+                },
+                "else": {
+                    "type": "array",
+                    "description": "Dialogue sequence to run if the condition is false.",
+                    "items": { "$ref": "#/$defs/DialogueNode" },
+                    "minItems": 1
+                }
+            },
+            "required": [ "type", "key", "value", "then" ],
+            "additionalProperties": false
+        },
+        "DialogueNode": {
+            "oneOf": [
+                { "$ref": "#/$defs/MessageNode" },
+                { "$ref": "#/$defs/NarrationNode" },
+                { "$ref": "#/$defs/ChoiceNode" },
+                { "$ref": "#/$defs/UpdateNode" },
+                { "$ref": "#/$defs/IfNode" }
+            ]
+        }
+    },
+    "$ref": "#/$defs/DialogueNode"
+}
