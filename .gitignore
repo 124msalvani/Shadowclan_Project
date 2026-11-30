@@ -2,3 +2,4 @@
 .godot/
 /android/
 .vs/
+git rm -r --cached .vs
