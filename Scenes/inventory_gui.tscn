@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://cc3t33dbwl50r"]
+
+[ext_resource type="Texture2D" uid="uid://ttcttdmovq4x" path="res://UIAssets/inventoryBoxPrototype.png" id="1_mcfc2"]
+[ext_resource type="PackedScene" uid="uid://c3soscc1bg1ow" path="res://Scenes/inventory_slot.tscn" id="2_mcfc2"]
+
+[node name="InventoryGUI" type="Control" unique_id=2123001792]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1639075026]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1283062478]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -243.5
+offset_top = -140.0
+offset_right = 244.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("1_mcfc2")
+
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer" unique_id=728685406]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -227.0
+offset_top = -120.0
+offset_right = 226.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/h_separation = 116
+columns = 4
+
+[node name="InventorySlot" parent="CanvasLayer/GridContainer" unique_id=278625526 instance=ExtResource("2_mcfc2")]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="InventorySlot2" parent="CanvasLayer/GridContainer" unique_id=1379098452 instance=ExtResource("2_mcfc2")]
+layout_mode = 2
+
+[node name="InventorySlot3" parent="CanvasLayer/GridContainer" unique_id=1735595119 instance=ExtResource("2_mcfc2")]
+layout_mode = 2
+
+[node name="InventorySlot4" parent="CanvasLayer/GridContainer" unique_id=1701445509 instance=ExtResource("2_mcfc2")]
+layout_mode = 2
+size_flags_horizontal = 8

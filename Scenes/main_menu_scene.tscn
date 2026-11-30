@@ -1,0 +1,231 @@
+[gd_scene format=3 uid="uid://lmrq4jw4a7c1"]
+
+[ext_resource type="Script" uid="uid://blogqygigo84l" path="res://Scripts/MainMenuScene.cs" id="1_l44du"]
+
+[node name="MainMenuScene" type="Control" unique_id=1306167864 node_paths=PackedStringArray("_startButton", "_optionsButton", "_creditsButton", "_homeButton", "_homeButton1", "_exitButton", "_mainMenu", "_optionsMenu", "_creditsMenu")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l44du")
+_startButton = NodePath("MenuBg/MainMenu/ButtonManager/VBoxContainer/StartButton")
+_optionsButton = NodePath("MenuBg/MainMenu/ButtonManager/VBoxContainer/OptionsButton")
+_creditsButton = NodePath("MenuBg/MainMenu/ButtonManager/VBoxContainer/CreditsButton")
+_homeButton = NodePath("MenuBg/OptionsMenu/HomeButton")
+_homeButton1 = NodePath("MenuBg/CreditsMenu/CButtonManager/HomeButton1")
+_exitButton = NodePath("MenuBg/MainMenu/ButtonManager/VBoxContainer/ExitButton")
+_mainMenu = NodePath("MenuBg/MainMenu")
+_optionsMenu = NodePath("MenuBg/OptionsMenu")
+_creditsMenu = NodePath("MenuBg/CreditsMenu")
+
+[node name="MenuBg" type="PanelContainer" parent="." unique_id=694249732]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainMenu" type="TextureRect" parent="MenuBg" unique_id=237998006]
+layout_mode = 2
+
+[node name="ButtonManager" type="Control" parent="MenuBg/MainMenu" unique_id=836762208]
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuBg/MainMenu/ButtonManager" unique_id=1463982760]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -152.0
+offset_top = -119.0
+offset_right = 159.0
+offset_bottom = 114.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StartButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=1998005971]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "Start Game"
+
+[node name="OptionsButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=1634763201]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "Options"
+
+[node name="CreditsButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=1482817434]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "Credits"
+
+[node name="ExitButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=81377517]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "Exit"
+
+[node name="OptionsMenu" type="TextureRect" parent="MenuBg" unique_id=449443932]
+visible = false
+layout_mode = 2
+
+[node name="OptionsLabel" type="Label" parent="MenuBg/OptionsMenu" unique_id=508511897]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -78.5
+offset_top = 30.0
+offset_right = 85.5
+offset_bottom = 89.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 43
+text = "Options"
+horizontal_alignment = 1
+
+[node name="VolumeLabel" type="Label" parent="MenuBg/OptionsMenu" unique_id=1714968048]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -130.0
+offset_top = -80.5
+offset_right = 130.0
+offset_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 33
+text = "Game Voulme"
+horizontal_alignment = 1
+
+[node name="HSlider" type="HSlider" parent="MenuBg/OptionsMenu" unique_id=416860637]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -351.5
+offset_top = -38.0
+offset_right = 351.5
+offset_bottom = 62.0
+grow_horizontal = 2
+grow_vertical = 2
+rounded = true
+
+[node name="HomeButton" type="Button" parent="MenuBg/OptionsMenu" unique_id=1439853994]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -113.0
+offset_top = 204.0
+offset_right = 119.0
+offset_bottom = 274.99963
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 33
+text = "Home"
+
+[node name="CreditsMenu" type="TextureRect" parent="MenuBg" unique_id=1617242987]
+visible = false
+layout_mode = 2
+
+[node name="CButtonManager" type="Control" parent="MenuBg/CreditsMenu" unique_id=1362062596]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HomeButton1" type="Button" parent="MenuBg/CreditsMenu/CButtonManager" unique_id=970267904]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -113.0
+offset_top = 204.0
+offset_right = 119.0
+offset_bottom = 274.99963
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 33
+text = "Home"
+
+[node name="TitleLabel" type="Label" parent="MenuBg/CreditsMenu/CButtonManager" unique_id=377294309]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -137.0
+offset_top = 22.0
+offset_right = 138.0
+offset_bottom = 119.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 43
+text = "Credits"
+horizontal_alignment = 1
+
+[node name="TeamLabel" type="Label" parent="MenuBg/CreditsMenu/CButtonManager" unique_id=299828368]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 14.0
+offset_top = -238.0
+offset_right = 329.0
+offset_bottom = 239.0
+grow_vertical = 2
+theme_override_font_sizes/font_size = 33
+text = "Willow -
+Maggie -
+Nina - 
+Ryan - 
+Jasper - "
+
+[node name="CreditLabel" type="Label" parent="MenuBg/CreditsMenu/CButtonManager" unique_id=1480322532]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -203.0
+offset_top = -179.0
+offset_right = 202.0
+offset_bottom = 121.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 33
+text = "Music: 
+UI Kit: "
+
+[node name="PlayLabel" type="Label" parent="MenuBg/CreditsMenu/CButtonManager" unique_id=75989392]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -329.0
+offset_top = -240.0
+offset_right = -14.0
+offset_bottom = 237.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_font_sizes/font_size = 33
+text = "How to PLay?"
