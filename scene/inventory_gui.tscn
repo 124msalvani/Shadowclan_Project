@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cc3t33dbwl50r"]
 
-[ext_resource type="Texture2D" uid="uid://ttcttdmovq4x" path="res://UIAssets/inventoryBoxPrototype.png" id="1_mcfc2"]
-[ext_resource type="PackedScene" uid="uid://c3soscc1bg1ow" path="res://Scenes/inventory_slot.tscn" id="2_mcfc2"]
+[ext_resource type="Texture2D" uid="uid://ttcttdmovq4x" path="res://graphic/inventoryBoxPrototype.png" id="1_mcfc2"]
+[ext_resource type="PackedScene" uid="uid://c3soscc1bg1ow" path="res://scene/inventory_slot.tscn" id="2_mcfc2"]
 
 [node name="InventoryGUI" type="Control" unique_id=2123001792]
 layout_mode = 3

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c3soscc1bg1ow"]
 
-[ext_resource type="Script" uid="uid://22s4ti3tdpo" path="res://InventorySlot.cs" id="1_0v82l"]
+[ext_resource type="Script" uid="uid://22s4ti3tdpo" path="res://script/InventorySlot.cs" id="1_0v82l"]
 
 [node name="InventorySlot" type="Control" unique_id=278625526]
 layout_mode = 3

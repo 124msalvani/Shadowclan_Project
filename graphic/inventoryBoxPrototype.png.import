@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0l3xx13a1e8n"
-path="res://.godot/imported/ticketPrototype.png-79948d1384c92b016dbeffc87c4a065e.ctex"
+uid="uid://ttcttdmovq4x"
+path="res://.godot/imported/inventoryBoxPrototype.png-19d10ee94b74a7956f490bced085f70e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://UIAssets/ticketPrototype.png"
-dest_files=["res://.godot/imported/ticketPrototype.png-79948d1384c92b016dbeffc87c4a065e.ctex"]
+source_file="res://graphic/inventoryBoxPrototype.png"
+dest_files=["res://.godot/imported/inventoryBoxPrototype.png-19d10ee94b74a7956f490bced085f70e.ctex"]
 
 [params]
 
