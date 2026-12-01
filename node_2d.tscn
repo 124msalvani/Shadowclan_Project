@@ -17,7 +17,7 @@ scale = Vector2(30.699995, 30.699995)
 shape = SubResource("RectangleShape2D_lm58m")
 
 [node name="CabinOneBg" type="Sprite2D" parent="." unique_id=1253782757]
-position = Vector2(841.625, 400.715)
+position = Vector2(840, 400.715)
 scale = Vector2(5, 5)
 texture = ExtResource("1_wtcfe")
 

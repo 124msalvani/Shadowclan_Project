@@ -21,5 +21,8 @@ public partial class CameraController : Camera2D
         Vector2 direction = Input.GetVector("MoveLeft", "MoveRight", "MoveUp", "MoveDown");
 
         Position += direction * MoveSpeed * (float)delta;
+
+        LimitLeft = 0;
+        LimitRight = 1675;
     }
 }

@@ -70,7 +70,7 @@ type MessageNode =
 {
 	Type: "msg",
 	Spkr: string,   // Character ID of the person saying the message.
-    Msg: string     // BBCode* content of the message.
+	Msg: string     // BBCode* content of the message.
 	Alias?: string, // [OPTIONAL] If this field is present, display
 					// this instead of the character's name.
 }
