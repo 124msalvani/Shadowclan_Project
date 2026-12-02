@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://lmrq4jw4a7c1"]
 
-[ext_resource type="Script" uid="uid://blogqygigo84l" path="res://Scripts/MainMenuScene.cs" id="1_l44du"]
+[ext_resource type="Script" uid="uid://blogqygigo84l" path="res://script/MainMenuScene.cs" id="1_l44du"]
 
 [node name="MainMenuScene" type="Control" unique_id=1306167864 node_paths=PackedStringArray("_startButton", "_optionsButton", "_creditsButton", "_homeButton", "_homeButton1", "_exitButton", "_mainMenu", "_optionsMenu", "_creditsMenu")]
 layout_mode = 3

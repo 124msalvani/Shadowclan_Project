@@ -22,6 +22,7 @@ Table of contents:
 .
 ├── scene          # .tscn files
 ├── script         # .cs source code
+├── uikit          # UI kit
 └── resource/      # game assets
 	├── story.json     # story state initializer
 	├── character/
