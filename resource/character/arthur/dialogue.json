@@ -43,70 +43,41 @@
 			"msg": "Perhaps you just need a moment to collect yourself."
 		},
 		{
-			"type": "choice",
-			"opts": {
-				"Where exactly are we?": [
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "On a train, last I checked."
-					},
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "Though I suppose that's not the answer you're looking for."
-					},
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "Though I suppose that's not the answer you're looking for."
-					},
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "I'm afraid I couldn't tell you where we are. Haven't seen a single landmark outside."
-					}
-				],
-				"When is the next stop?": [
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "That's a rather good question."
-					},
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "They've been announcing our arrival for quite some time now."
-					},
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "Yet here we are. Still moving."
-					}
-				],
-				"Where can I find the conductor?": [
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "I'd imagine somewhere toward the front of the train."
-					},
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "He might be able to explain what's going on"
-					},
-					{
-						"type": "msg",
-						"spkr": "arthur",
-						"msg": "If you find him, do let me know what he says."
-					}
-				]
-			}
+			"type":"msg",
+			"spkr": "you",
+			"msg": "How long have we been traveling?"
 		},
 		{
 			"type": "msg",
 			"spkr": "arthur",
+			"msg": "Longer than I care to remember."
+		},
+		{
+			"type":"msg",
+			"spkr": "arthur",
+			"msg": "Come to think of it, I can't recall the last time this train stopped."
+		},
+		{
+			"type": "msg",
+			"spkr": "you",
+			"msg": "That's strange..."
+		},
+		{
+			"type": "msg",
+			"spkr": "arthur",
+			"msg": "Indeed. Though I suppose there isn't much we can do about it from here."
+
+		},
+		{
+
+			"type": "msg",
+			"spkr": "arthur",
 			"msg": "Why don't you have a look around? Might help jog your memory."
+		},
+		{
+			"type": "msg",
+			"spkr": "arthur",
+			"msg": "If you have any questions, you're welcome to ask."
 		},
 		{
 			"type": "msg",
@@ -168,8 +139,19 @@
 				{
 					"type": "msg",
 					"spkr": "arthur",
-					"msg": "Funny thing, though. I don't recall ever seeing anyone come out of that partiular compartment. "
+					"msg": "Funny thing, though. I haven't seen the passenger from that compartment in quite some time. "
 				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "What happened to them?"
+
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "I'm afraid I couldn't tell you."
+				}
 				{
 					"type": "msg",
 					"spkr": "you",
@@ -189,6 +171,16 @@
 					"type": "msg",
 					"spkr": "arthur",
 					"msg": "Might be worth your while."
+				},
+				{
+					"type": "msg",
+					"spkr": "arthur",
+					"msg": "There's another passenger in the dining car just ahead. He might know something about the ticket."
+				},
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "I'll speak with him."
 				},
 				{
 					"type": "msg",
@@ -228,18 +220,76 @@
 					"msg": "Still looking around, are you?" 
 				},
 				{
-					"type":"msg",
-					"spkr": "you",
-					"msg": "I was hoping something might jog my memory."
-				},
-				{
-					"type":"msg",
-					"spkr": "arthur",
-					"msg": "Take your time. No sense rushing when we haven't even reached the next station."
+					"type": "choice",
+					"opts": {
+						"Where exactly are we?": [
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "On a train, last I checked."
+							},
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "Though I suppose that's not the answer you're looking for."
+							},
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "Though I suppose that's not the answer you're looking for."
+							},
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "I'm afraid I couldn't tell you where we are. Haven't seen a single landmark outside."
+							}
+						],
+						"When is the next stop?": [
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "That's a rather good question."
+							},
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "They've been announcing our arrival for quite some time now."
+							},
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "Yet here we are. Still moving."
+							}
+						],
+						"Where can I find the conductor?": [
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "I'd imagine somewhere toward the front of the train."
+							},
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "she might be able to explain what's going on"
+							},
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "Though I wouldn't expect her to be particularly forthcoming."
+							}
+						],
+						"I'll keep looking around.": [
+							{
+								"type": "msg",
+								"spkr": "arthur",
+								"msg": "Of course. Take your time."
+							}
+						]
+					}
 				}
 			]
 		}
-	],
+	],	
 	"waiting-for-photo": [
 		{
 			"type": "if",
