@@ -1,4 +1,8 @@
+<<<<<<< Updated upstream
 [gd_scene format=3 uid="uid://mqy0pnj7bh3n"]
+=======
+[gd_scene format=3 uid="uid://bhswefopuru74"]
+>>>>>>> Stashed changes
 
 [ext_resource type="Texture2D" uid="uid://bxdflv0ahbq8k" path="res://resource/graphic/cabin-one-bg.png" id="1_wtcfe"]
 [ext_resource type="Script" uid="uid://cv20q3ad8btir" path="res://script/CameraController.cs" id="2_0e48y"]
