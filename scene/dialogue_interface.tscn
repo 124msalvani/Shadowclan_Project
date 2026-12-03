@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://cxb7yovk0p4p1"]
 
-[ext_resource type="Theme" uid="uid://b4fsn5dritrp2" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_ucdm4"]
-[ext_resource type="Texture2D" uid="uid://wobt656lqecn" path="res://uikit/arena-ticket/pixel/atlas.png" id="2_i7fro"]
-[ext_resource type="FontFile" uid="uid://cum2r6l0tevtv" path="res://uikit/arena-ticket/font/arena-ticket_pixel.tres" id="3_3yjds"]
+[ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_ucdm4"]
+[ext_resource type="FontFile" uid="uid://re84uaby6qqj" path="res://uikit/arena-ticket/font/arena-ticket_pixel.tres" id="3_3yjds"]
 
 [node name="DialogueInterface" type="Control" unique_id=574923180]
 layout_mode = 3
@@ -11,25 +10,52 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="CharPortrait" type="PanelContainer" parent="." unique_id=1161882849]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -255.0
+offset_top = -225.0
+offset_right = -15.0
+offset_bottom = -60.0
+grow_horizontal = 0
+grow_vertical = 0
 theme = ExtResource("1_ucdm4")
 
-[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=2007746825]
+[node name="TextureRect" type="TextureRect" parent="CharPortrait" unique_id=88050943]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamePlate" type="Button" parent="." unique_id=1437407628]
 layout_mode = 0
+offset_left = 886.0
+offset_top = 589.0
+offset_right = 1153.0
+offset_bottom = 641.0
+theme = ExtResource("1_ucdm4")
+disabled = true
+
+[node name="TextBox" type="PanelContainer" parent="." unique_id=1875451060]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -136.0
 offset_right = 884.0
-offset_bottom = 232.0
-texture = ExtResource("2_i7fro")
-region_rect = Rect2(34.577286, 0, 66.53011, 31.799995)
+grow_vertical = 0
+theme = ExtResource("1_ucdm4")
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1582374178]
-layout_mode = 0
-offset_left = 2.0
-offset_top = 52.0
-offset_right = 869.0
-offset_bottom = 178.0
-theme_override_constants/margin_left = 141
-theme_override_constants/margin_right = 138
+[node name="MarginContainer" type="MarginContainer" parent="TextBox" unique_id=1582374178]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_right = 5
 
-[node name="Label" type="Label" parent="MarginContainer" unique_id=416315421]
+[node name="Label" type="Label" parent="TextBox/MarginContainer" unique_id=416315421]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_3yjds")
 theme_override_font_sizes/font_size = 16

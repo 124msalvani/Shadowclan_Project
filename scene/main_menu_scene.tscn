@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://lmrq4jw4a7c1"]
 
 [ext_resource type="Script" uid="uid://blogqygigo84l" path="res://script/MainMenuScene.cs" id="1_l44du"]
+[ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="2_diqvd"]
 
 [node name="MainMenuScene" type="Control" unique_id=1306167864 node_paths=PackedStringArray("_startButton", "_optionsButton", "_creditsButton", "_homeButton", "_homeButton1", "_exitButton", "_mainMenu", "_optionsMenu", "_creditsMenu")]
 layout_mode = 3
@@ -27,14 +28,16 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("2_diqvd")
 
 [node name="MainMenu" type="TextureRect" parent="MenuBg" unique_id=237998006]
 layout_mode = 2
 
 [node name="ButtonManager" type="Control" parent="MenuBg/MainMenu" unique_id=836762208]
-anchors_preset = 0
-offset_right = 1152.0
-offset_bottom = 648.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -45,12 +48,14 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -152.0
-offset_top = -119.0
-offset_right = 159.0
-offset_bottom = 114.0
+offset_left = -100.0
+offset_top = 47.0
+offset_right = 100.0
+offset_bottom = 123.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 14
+alignment = 1
 
 [node name="StartButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=1998005971]
 layout_mode = 2
