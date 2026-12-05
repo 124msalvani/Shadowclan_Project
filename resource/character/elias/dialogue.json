@@ -1,0 +1,180 @@
+{
+    "first-meeting": [
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Excuse me?"
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "alias": "Nervous passenger",
+            "msg": "I didn't do anything!"
+
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "What?"
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "alias":"Nervous passenger",
+            "msg": "Oh! Sorry. I thought you were someone else."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "alias": "Nervous passenger",
+            "msg": "No, no. It's quite alright. I'm just a little on edge."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "alias": "Nervous passenger",
+            "msg": "Elias Mercer. That's my name."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "Is there something you need?"
+        },
+        {
+            "type":"msg",
+            "spkr": "you",
+            "msg": "I;m trying to figure out what's going on with this train."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "Going on? What makes you think something's going on?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "I woke up without any memory of baording."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Nobody seems to know where we're going, either."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "You don't remember anything?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Nothing before waking up."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "Right...Well, I'm sure there's a perfectly reasonable explanation for that."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Do you know what that explanation might be?"
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "Me? No! Certainly not."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "I'm just a passenger. Nothing more."
+        },
+        {
+            "type": "update",
+            "key": "elias-state",
+            "value": "waiting-for-ticket"
+        }     
+    ],
+    "waiting-for-ticket": [
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "Oh...Was there something else?"
+        },
+        {
+            "type": "choice",
+            "opts": {
+                "Do you remember boarding the train?": [
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Of course I do. Why wouldn't I?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Which station did you board at?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Which station? Well, it was.."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "I can't quite remember the name."
+                    },
+                     {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "You don't remember either?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "That's not what I said!"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "It's just been a long journey. People forget things."
+                    }
+                ],
+                "Has this train stopped recently?": [
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Stopped? Yes, of course. At the previous station."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "How long ago was that?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "An hour? Perhaps two? I wasn't keeping track."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Do you remember the name of the station?"
+                    }, 
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "No. I wasn't looking out the window."
+                    },
+                      {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Why does it matter, anyway?"
+                    }
+                ]
+            }
+        }
+    ]
+}
