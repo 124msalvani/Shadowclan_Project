@@ -1,0 +1,145 @@
+{
+    "first-meeting": [
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "alias": "Mysterious Passenger",
+            "msg": "There you are."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Were you expecting me?"
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "alias": "Mysterious Passenger",
+            "msg": "In a manner of speaking."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Do we know each other?"
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "alias": "Mysterious Passenger",
+            "msg": "You really don't remember, do you?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Remember what?"
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "alias": "Mysterious Passenger",
+            "msg": "Interesting."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "What's Interesting?"
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "alias": "Mysterious Passenger",
+            "msg": "Nothing you need to concern yourself with just yet."
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "alias": "Mysterious Passenger",
+            "msg": "Vivienne Vale. Since introductions appear to be necessary."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "I'm sorry. I don't remember much of anything."
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "There's no need to apologize. I doubt it was your decision to forget."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "What do you mean by that?"
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Tell me. What brought you to this carriage?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "I found a ticket belonging to Compartment 03."
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Of course you did."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Do you know anything about it?"
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Perhaps. What have the others told you?"
+        },
+        {
+			"type": "msg",
+			"spkr": "you",
+			"msg": "Arthur told me where to find the compartment. Elias said the passenger already left."
+		},
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Did he now?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "You don't believe him?"
+        },
+           {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Elias believes whatever makes him feel safest."
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Whether or not it's true is another matter entirely."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Then what actually happened?"
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "I think you'll find that compartment far more informative than I am. "
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Have a look inside. You might find something familiar."
+        },
+        {
+            "type": "update",
+            "key": "vivienne-state",
+            "value": "waiting-for-evidence"
+        }      
+    ]
+}
