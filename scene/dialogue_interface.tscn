@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cxb7yovk0p4p1"]
 
 [ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_ucdm4"]
-[ext_resource type="FontFile" uid="uid://re84uaby6qqj" path="res://uikit/arena-ticket/font/arena-ticket_pixel.tres" id="3_3yjds"]
+[ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="2_e31s7"]
 
 [node name="DialogueInterface" type="Control" unique_id=574923180]
 layout_mode = 3
@@ -52,11 +52,13 @@ theme = ExtResource("1_ucdm4")
 
 [node name="MarginContainer" type="MarginContainer" parent="TextBox" unique_id=1582374178]
 layout_mode = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_right = 5
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 5
 
 [node name="Label" type="Label" parent="TextBox/MarginContainer" unique_id=416315421]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("3_3yjds")
+theme_override_fonts/font = ExtResource("2_e31s7")
 theme_override_font_sizes/font_size = 16
 vertical_alignment = 1
