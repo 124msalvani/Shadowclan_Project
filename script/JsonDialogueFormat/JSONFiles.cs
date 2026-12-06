@@ -11,6 +11,6 @@
 
 using Godot;
 
-public record CharacterProfileData(string Name, string InitialState);
+public record CharacterProfile(string Name, string InitialState, Texture2D portrait);
 
-public record ItemData(string Name, string Desc, DialogueNode[] Pickup);
+public record ItemData(string Name, string Desc, DialogueNode[] Pickup, Texture2D portrait);

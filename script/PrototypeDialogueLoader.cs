@@ -26,7 +26,7 @@ public partial class PrototypeDialogueLoader : Node
 		// switch statement.
 		dNode.Match(
 			msg => {
-				GD.Print(indent + $"{msg.Alias ?? msg.Speaker}:\n{indent}{msg.Msg}");
+				GD.Print(indent + $"{msg.Alias ?? Story.Instance.GetCharacterName(msg.Speaker)}:\n{indent}{msg.Msg}");
 			},
 			narration => {
 				GD.Print(indent + $"* {narration.Msg}");
