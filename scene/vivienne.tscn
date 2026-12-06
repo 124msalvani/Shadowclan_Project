@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://drq2dyp1045hn"]
+
+[ext_resource type="Texture2D" uid="uid://dducunsg1avjf" path="res://resource/graphic/vivienne.png" id="1_vgwup"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1349938563]
+texture = ExtResource("1_vgwup")
