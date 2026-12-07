@@ -1,0 +1,20 @@
+{
+    "json.schemas": [
+        {
+            "fileMatch": [ "dialogue.json" ],
+            "url": "./resource/json-schema/dialogue-schema.json"
+        },
+        {
+            "fileMatch": [ "profile.json" ],
+            "url": "./resource/json-schema/character-profile-schema.json"
+        },
+        {
+            "fileMatch": [ "item.json" ],
+            "url": ".resource/json-schema/item-schema.json"
+        },
+        {
+            "fileMatch": [ "story.json" ],
+            "url": ".resource/json-schema/story-schema.json"
+        }
+    ]
+}
