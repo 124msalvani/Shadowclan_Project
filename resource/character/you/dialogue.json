@@ -1,0 +1,26 @@
+{
+    "introspection": [
+        {
+            "type": "narration",
+            "msg": "You do some looking inward."
+        },
+        {
+            "type": "narration",
+            "msg": "Try starting with the man in the mirror, y'know?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": ". . ."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": ". . ."
+        },
+        {
+            "type": "narration",
+            "msg": "You're not one for conversation."
+        }
+    ]
+}
