@@ -16,15 +16,15 @@ using System.Collections.Generic;
 
 public partial class JSONLoader : Node 
 {
-	public static JSONLoader Instance {get; private set;}
+    public static JSONLoader Instance {get; private set;}
 
-	public override void _Ready()
-	{
-		if (Instance is null)
-			Instance = this;
-		else
-			QueueFree();
-	}
+    public override void _Ready()
+    {
+        if (Instance is null)
+            Instance = this;
+        else
+            QueueFree();
+    }
 
     public List<(string,string)> GetStoryStateInitializers()
     {
@@ -37,38 +37,38 @@ public partial class JSONLoader : Node
         return list;
     }
 
-	public ItemData GetItemData(string item)
-	{
-		string jsonPath     = $"res://resource/item/{item}/item.json",
+    public ItemData GetItemData(string item)
+    {
+        string jsonPath     = $"res://resource/item/{item}/item.json",
                portraitPath = $"res://resource/item/{item}/portrait.png";
         Texture2D itemPortrait = ResourceLoader.Load<Texture2D>(portraitPath, "Godot.Texture2D");
-		FileAccess itemJson = FileAccess.Open(jsonPath, FileAccess.ModeFlags.Read);
-		JsonObject obj = JsonNode.Parse(itemJson.GetAsText()).AsObject();
-		return new ItemData(
-			obj["name"].GetValue<string>(),
-			obj["desc"].GetValue<string>(),
-			DialogueNode.FromJSONArray(obj["pickup"].AsArray()),
+        FileAccess itemJson = FileAccess.Open(jsonPath, FileAccess.ModeFlags.Read);
+        JsonObject obj = JsonNode.Parse(itemJson.GetAsText()).AsObject();
+        return new ItemData(
+            obj["name"].GetValue<string>(),
+            obj["desc"].GetValue<string>(),
+            DialogueNode.FromJSONArray(obj["pickup"].AsArray()),
             itemPortrait);
-	}
+    }
 
-	public CharacterProfile GetCharacterProfileData(string character)
-	{
-		string filePath     = $"res://resource/character/{character}/profile.json",
+    public CharacterProfile GetCharacterProfileData(string character)
+    {
+        string filePath     = $"res://resource/character/{character}/profile.json",
                portraitPath = $"res://resource/character/{character}/portrait.png";
-		FileAccess profileJson = FileAccess.Open(filePath, FileAccess.ModeFlags.Read);
+        FileAccess profileJson = FileAccess.Open(filePath, FileAccess.ModeFlags.Read);
         Texture2D characterPortrait = ResourceLoader.Load<Texture2D>(portraitPath, "Godot.Texture2D");
-		JsonNode obj = JsonNode.Parse(profileJson.GetAsText()).AsObject();
-		return new CharacterProfile(
-			obj["name"].GetValue<string>(),
-			obj["initial-state"].GetValue<string>(),
+        JsonNode obj = JsonNode.Parse(profileJson.GetAsText()).AsObject();
+        return new CharacterProfile(
+            obj["name"].GetValue<string>(),
+            obj["initial-state"].GetValue<string>(),
             characterPortrait);
-	}
+    }
 
-	public DialogueNode[] GetCharacterDialogueForState(string character, string state)
-	{
-		string filePath = $"res://resource/character/{character}/dialogue.json";
-		FileAccess dialogueJson = FileAccess.Open(filePath, FileAccess.ModeFlags.Read);
-		JsonNode obj = JsonNode.Parse(dialogueJson.GetAsText()).AsObject();
-		return DialogueNode.FromJSONArray(obj[state].AsArray());
-	}
+    public DialogueNode[] GetCharacterDialogueForState(string character, string state)
+    {
+        string filePath = $"res://resource/character/{character}/dialogue.json";
+        FileAccess dialogueJson = FileAccess.Open(filePath, FileAccess.ModeFlags.Read);
+        JsonNode obj = JsonNode.Parse(dialogueJson.GetAsText()).AsObject();
+        return DialogueNode.FromJSONArray(obj[state].AsArray());
+    }
 }
