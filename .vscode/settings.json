@@ -10,11 +10,11 @@
         },
         {
             "fileMatch": [ "item.json" ],
-            "url": ".resource/json-schema/item-schema.json"
+            "url": "./resource/json-schema/item-schema.json"
         },
         {
             "fileMatch": [ "story.json" ],
-            "url": ".resource/json-schema/story-schema.json"
+            "url": "./resource/json-schema/story-schema.json"
         }
     ]
 }
