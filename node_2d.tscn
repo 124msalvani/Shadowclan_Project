@@ -10,6 +10,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_387ll"]
+size = Vector2(121.39502, 648.45496)
+
 [node name="Gym" type="Node2D" unique_id=1741983676]
 
 [node name="Background Collider" type="Area2D" parent="." unique_id=2013841706]
@@ -28,3 +31,15 @@ texture = ExtResource("1_wtcfe")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=231939170]
 position = Vector2(841.605, 457.09)
 script = ExtResource("2_0e48y")
+
+[node name="LeftArea" type="Area2D" parent="Camera2D" unique_id=1387360955]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/LeftArea" unique_id=1539563047]
+position = Vector2(-514.605, -0.31747437)
+shape = SubResource("RectangleShape2D_387ll")
+
+[node name="RightArea" type="Area2D" parent="Camera2D" unique_id=1441120940]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/RightArea" unique_id=1456941499]
+position = Vector2(515.12, -0.317)
+shape = SubResource("RectangleShape2D_387ll")
