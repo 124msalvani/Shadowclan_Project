@@ -1,0 +1,10 @@
+{
+    "name": "Photo",
+    "desc": "<description>",
+    "pickup": [
+        {
+            "type": "narration",
+            "msg": "Got Photo"
+        }
+    ]
+}

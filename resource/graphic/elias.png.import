@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drklfo82y7eoy"
-path="res://.godot/imported/portrait.png-1dd27015c10b4bca77cce4053ecd8a94.ctex"
+uid="uid://bv57j20dk7b0j"
+path="res://.godot/imported/elias.png-ea3ce90ee1496623eb54ca0f00e0b188.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://item/key/portrait.png"
-dest_files=["res://.godot/imported/portrait.png-1dd27015c10b4bca77cce4053ecd8a94.ctex"]
+source_file="res://resource/graphic/elias.png"
+dest_files=["res://.godot/imported/elias.png-ea3ce90ee1496623eb54ca0f00e0b188.ctex"]
 
 [params]
 
