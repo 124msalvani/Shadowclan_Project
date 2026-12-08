@@ -24,6 +24,10 @@ texture = ExtResource("1_wtcfe")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=231939170]
 position = Vector2(841.605, 457.09)
+limit_left = 7
+limit_top = 6
+limit_right = 1675
+limit_bottom = 801
 script = ExtResource("2_0e48y")
 
 [node name="PrototypeDialogueLoader" type="Node" parent="." unique_id=886783112]

@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://lmrq4jw4a7c1"]
 
 [ext_resource type="Script" uid="uid://blogqygigo84l" path="res://script/MainMenuScene.cs" id="1_l44du"]
+[ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="2_diqvd"]
+[ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="3_ktfc4"]
 
 [node name="MainMenuScene" type="Control" unique_id=1306167864 node_paths=PackedStringArray("_startButton", "_optionsButton", "_creditsButton", "_homeButton", "_homeButton1", "_exitButton", "_mainMenu", "_optionsMenu", "_creditsMenu")]
 layout_mode = 3
@@ -27,14 +29,16 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("2_diqvd")
 
 [node name="MainMenu" type="TextureRect" parent="MenuBg" unique_id=237998006]
 layout_mode = 2
 
 [node name="ButtonManager" type="Control" parent="MenuBg/MainMenu" unique_id=836762208]
-anchors_preset = 0
-offset_right = 1152.0
-offset_bottom = 648.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -45,30 +49,36 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -152.0
-offset_top = -119.0
-offset_right = 159.0
-offset_bottom = 114.0
+offset_left = -189.5
+offset_top = -25.0
+offset_right = 189.5
+offset_bottom = 231.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 14
+alignment = 1
 
 [node name="StartButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=1998005971]
 layout_mode = 2
-theme_override_font_sizes/font_size = 33
+theme_override_fonts/font = ExtResource("3_ktfc4")
+theme_override_font_sizes/font_size = 53
 text = "Start Game"
 
 [node name="OptionsButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=1634763201]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 33
 text = "Options"
 
 [node name="CreditsButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=1482817434]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 33
 text = "Credits"
 
 [node name="ExitButton" type="Button" parent="MenuBg/MainMenu/ButtonManager/VBoxContainer" unique_id=81377517]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 33
 text = "Exit"
 
@@ -81,11 +91,12 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -78.5
-offset_top = 30.0
-offset_right = 85.5
-offset_bottom = 89.0
+offset_left = -99.0
+offset_top = 43.0
+offset_right = 106.0
+offset_bottom = 102.0
 grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 43
 text = "Options"
 horizontal_alignment = 1
@@ -98,11 +109,12 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -130.0
-offset_top = -80.5
+offset_top = -60.5
 offset_right = 130.0
-offset_bottom = 0.5
+offset_bottom = 20.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 33
 text = "Game Voulme"
 horizontal_alignment = 1
@@ -135,6 +147,7 @@ offset_right = 119.0
 offset_bottom = 274.99963
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 33
 text = "Home"
 
@@ -163,6 +176,7 @@ offset_right = 119.0
 offset_bottom = 274.99963
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 33
 text = "Home"
 
@@ -172,10 +186,11 @@ anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -137.0
-offset_top = 22.0
+offset_top = 41.0
 offset_right = 138.0
-offset_bottom = 119.0
+offset_bottom = 138.0
 grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 43
 text = "Credits"
 horizontal_alignment = 1
@@ -186,11 +201,12 @@ anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
 offset_left = 14.0
-offset_top = -238.0
+offset_top = -208.0
 offset_right = 329.0
-offset_bottom = 239.0
+offset_bottom = 269.0
 grow_vertical = 2
-theme_override_font_sizes/font_size = 33
+theme_override_fonts/font = ExtResource("3_ktfc4")
+theme_override_font_sizes/font_size = 23
 text = "Willow -
 Maggie -
 Nina - 
@@ -205,12 +221,13 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -203.0
-offset_top = -179.0
+offset_top = -206.0
 offset_right = 202.0
-offset_bottom = 121.0
+offset_bottom = 94.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 33
+theme_override_fonts/font = ExtResource("3_ktfc4")
+theme_override_font_sizes/font_size = 23
 text = "Music: 
 UI Kit: "
 
@@ -222,10 +239,11 @@ anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
 offset_left = -329.0
-offset_top = -240.0
+offset_top = -207.0
 offset_right = -14.0
-offset_bottom = 237.0
+offset_bottom = 270.0
 grow_horizontal = 0
 grow_vertical = 2
-theme_override_font_sizes/font_size = 33
+theme_override_fonts/font = ExtResource("3_ktfc4")
+theme_override_font_sizes/font_size = 23
 text = "How to PLay?"
