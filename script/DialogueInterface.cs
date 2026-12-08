@@ -23,10 +23,12 @@ public partial class DialogueInterface : Control
         dNode.Match(
             msg =>
             {
+                //_charPortrait.Texture = Story.Instance.Characters[msg.Speaker].Portrait;
                 _charPortrait.Show();
-                //_charPortrait = char speaking
+
                 _namePlate.Show();
-                _namePlate.Text = msg.Alias ?? msg.Speaker; 
+                _namePlate.Text = msg.Alias ?? Story.Instance.GetCharacterName(msg.Speaker); 
+
                 _dialogueText.Text = msg.Msg;
             },
 
