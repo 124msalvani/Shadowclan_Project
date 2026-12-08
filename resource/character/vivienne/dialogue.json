@@ -141,5 +141,458 @@
             "key": "vivienne-state",
             "value": "waiting-for-evidence"
         }      
+    ],
+    "waiting-for-evidence": [
+        {
+            "type": "if",
+            "key": "elias-state",
+            "value": "finished",
+            "then": [
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Welcome back. I take it you've learned something?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Elias finally told me what happened."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "I'm surprised he found the courage."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "The passenger from Compartment 03 never left."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "The passenger from Compartment 03 never left."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "No. They didn't."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "They confronted the Conductor, and something happened to them."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "That's correct."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "You knew all of this?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Most of it."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "I found a photograph inside the compartment."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Arthur recognized me in it."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "And what do you make of that?"
+                },
+                {
+                    "type": "choice",
+                    "opts": {
+                        "I think the missing passenger is me.": [
+                            {
+                                "type":"msg",
+                                "spkr": "vivienne",
+                                "msg": "You've finally reached the right conclusion."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "So it's true?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "I'm afraid so."
+                            }
+                        ],
+                        "I think someone is hiding my identity.": [
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "A reasonable conclusion."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "But consider whose identity has been removed from the manifest."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "The passenger from Compartment 03..."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "Your identity."
+                            }
+                        ],
+                        "I still don't understand what's happening.": [
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "The ticket, the photograph, the missing name."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "They all point toward the same person."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Me?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "Precisely."
+                            }
+                        ]
+                    }
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Compartment 03 was mine?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Yes. We spoke quite often before your disappearance."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Why didn't you tell me when we first met?"
+                },
+                {
+                    "type":"msg",
+                    "spkr":"vivienne",
+                    "msg": "Would you have believed me?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "I don't know."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "You woke up without your memories. Surrounded by strangers, with no understanding of where you were."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "I thought it best that you discover the evidence yourself."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "What happened before I lost my memories?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "You noticed that something was wrong with this train."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "None of us could remember boarding. None of us knew our destination."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Yet the Conductor insisited that everything was perfectly normal."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "And I didn't believe her?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Not for a moment."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "You were determined to find out why we couldn't leave."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "So I went to confront her."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Against the advice of several passengers."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Including you?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "No. I encouraged you."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Why?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Because I wanted answers just as much as you did."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "I simply didn't anticipate what would happen afterward."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "The Conductor took my memories?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "I can't tell you exactly what she did."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "But you disappeared after confronting her, and now you've returned without any recollection of us."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "I find that rather difficult to dimiss as a coincidence."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Then I need to speak with her again."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "I suspected you might say that."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "You're not going to stop me?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Would it make any difference if I tried?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Probably not."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Some things haven't changed, then."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "You'll find her in the final carriage."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "This time, don't let her convince you that everything is as it should be."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Thank you, Vivienne."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Let's hope this is the last time we have this conversation."
+                },
+                {
+                    "type": "update",
+                    "key": "vivienne-state",
+                    "value": "finished"
+                }
+            ],
+            "else": [
+                {
+                    "type": "msg",
+                    "spkr": "vivienne",
+                    "msg": "Something else on your mind?"
+                },
+                {
+                    "type": "choice",
+                    "opts": {
+                        "Why do you seem to recognize me?": [
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "Perhaps we've crossed paths before."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Before I woke up?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "That would certainly explain a few things, wouldn't it? "
+                            }
+                        ],
+                        "What do you know about the Conductor?": [
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "She's remarkably good at avoiding difficult questions."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Have you spoken with her?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "Enough to know that her assurances mean very little."
+                            }
+                        ],
+                        "Why don't you trust Elias?": [
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "It's not that I distrust him."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "Fear has a rather unfortunate influence on honesty."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "Give him a reason to tell the truth, and perhaps he will."
+                            }
+                        ],
+                        "What should I do next?": [
+                            {
+                                "type": "if",
+                                "key": "got-photograph",
+                                "value": "true",
+                                "then": [
+                                    {
+                                        "type": "msg",
+                                        "spkr": "vivienne",
+                                        "msg": "Show Arthur what you've found."
+                                    },
+                                    {
+                                        "type": "msg",
+                                        "spkr": "vivienne",
+                                        "msg": "Then speak with Elias again. He may have something else to tell you."
+                                    }
+                                ],
+                                "else": [
+                                    {
+                                        "type": "msg",
+                                        "spkr": "vivienne",
+                                        "msg": "Search Compartment 03."
+                                    },
+                                    {
+                                        "type": "msg",
+                                        "spkr": "vivienne",
+                                        "msg": "I'm sure you'll find something worth investigating."
+                                    }
+                                ]
+                            }
+                        ],
+                        "I'll come back later.": [
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "I'll be here."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "vivienne",
+                                "msg": "It's not as though I have anywhere else to go."
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "finished": [
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Still having second thoughts?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "I just want to make sure I'm doing the right thing."
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "You've come too far to turn back now."
+        },
+        {
+           "type": "msg",
+           "spkr": "vivienne",
+           "msg": "Whatever happens, remember what you've discovered." 
+        },
+        {
+            "type": "msg",
+            "spkr": "vivienne",
+            "msg": "Don't allow her to take that away from you again."
+        }
     ]
 }
