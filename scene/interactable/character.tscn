@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b43hjicjopyqc"]
+
+[ext_resource type="Script" uid="uid://b2281u10jjvpb" path="res://script/Interactable/Character.cs" id="1_wu2xn"]
+
+[node name="Character" type="Node2D" unique_id=573232257]
+script = ExtResource("1_wu2xn")
