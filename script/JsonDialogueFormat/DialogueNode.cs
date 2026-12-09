@@ -1,7 +1,7 @@
 /// File:       DialogueNode.cs
 /// Author:     Willow Buckley
-/// Version:    2
-/// Changes:    Add static constructors FromJSONArray and FromJSONObject
+/// Version:    3
+/// Changes:    Add Match function that takes Action arguments instead of Func
 /// Modified:   2026.11.29
 /// Course:     CPSC 240
 /// Instructor: Professor Jacklitsch
@@ -37,6 +37,15 @@ public abstract record DialogueNode
         Func<UpdateNode,    TResult> update,
         Func<IfNode,        TResult> if_
     );
+    /// Abstract Function: Match (Action version)
+    /// Like the Func version but callbacks don't need to return anything
+    public abstract void Match(
+        Action<MessageNode  > msg,
+        Action<NarrationNode> narration,
+        Action<ChoiceNode   > choice,
+        Action<UpdateNode   > update,
+        Action<IfNode       > if_
+    );
 
     public sealed record MessageNode(
         string Speaker,
@@ -53,6 +62,13 @@ public abstract record DialogueNode
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
         ) => msg(this);
+        public override void Match(
+            Action<MessageNode  > msg,
+            Action<NarrationNode> narration,
+            Action<ChoiceNode   > choice,
+            Action<UpdateNode   > update,
+            Action<IfNode       > if_
+        ) => msg(this);
     }
 
     public sealed record NarrationNode(
@@ -65,6 +81,13 @@ public abstract record DialogueNode
             Func<ChoiceNode,    TResult> choice,
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
+        ) => narration(this);
+        public override void Match(
+            Action<MessageNode  > msg,
+            Action<NarrationNode> narration,
+            Action<ChoiceNode   > choice,
+            Action<UpdateNode   > update,
+            Action<IfNode       > if_
         ) => narration(this);
     }
 
@@ -79,6 +102,13 @@ public abstract record DialogueNode
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
         ) => choice(this);
+        public override void Match(
+            Action<MessageNode  > msg,
+            Action<NarrationNode> narration,
+            Action<ChoiceNode   > choice,
+            Action<UpdateNode   > update,
+            Action<IfNode       > if_
+        ) => choice(this);
     }
 
     public sealed record UpdateNode(
@@ -92,6 +122,13 @@ public abstract record DialogueNode
             Func<ChoiceNode,    TResult> choice,
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
+        ) => update(this);
+        public override void Match(
+            Action<MessageNode  > msg,
+            Action<NarrationNode> narration,
+            Action<ChoiceNode   > choice,
+            Action<UpdateNode   > update,
+            Action<IfNode       > if_
         ) => update(this);
     }
 
@@ -108,6 +145,13 @@ public abstract record DialogueNode
             Func<ChoiceNode,    TResult> choice,
             Func<UpdateNode,    TResult> update,
             Func<IfNode,        TResult> if_
+        ) => if_(this);
+        public override void Match(
+            Action<MessageNode  > msg,
+            Action<NarrationNode> narration,
+            Action<ChoiceNode   > choice,
+            Action<UpdateNode   > update,
+            Action<IfNode       > if_
         ) => if_(this);
     }
 
@@ -141,8 +185,9 @@ public abstract record DialogueNode
 
             case "choice":
                 Dictionary<string, DialogueNode[]> opts = [];
-                foreach (var (key, value) in obj)
+                foreach (var (key, value) in obj["opts"].AsObject()) {
                     opts.Add(key, FromJSONArray(value.AsArray()));
+                }
                 return new ChoiceNode(opts);
 
             case "if":

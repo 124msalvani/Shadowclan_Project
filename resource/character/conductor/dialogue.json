@@ -1,0 +1,607 @@
+{
+    "first-meeting": [
+        {
+            "type" : "if",
+            "key" : "vivienne-state",
+            "value" : "finished",
+            "then" : [
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "Good evening. Is there something I can assist you with?"
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "I think you know why I'm here."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "I'm afraid you'll have to be more specific."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "Compartment 03."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "Ah."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "I had hoped you would enjoy a more peaceful journey this time."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "This time?"
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "You've always been rather persistent."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "You remember me."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "Naturally. It is my responsibility to know my passengers."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "Then you know what happened to me."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "I know that you caused quite a disturbance during your previous visit."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "Because I wanted to know why this train wouldn't stop?"
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "Among other things."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "I woke up in the passenger car without any memories."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "My name was removed from the manifest. Nobody would tell me what happened."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "And yet here you are."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "Perfectly unharmed."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "You call this unharmed?"
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "I call it an opportunity to begin again."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "I didn't ask for that."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "No. You didn't."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "But sometimes passengers require assistance understanding what is best for them."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "You took my memories."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "I removed an obstacle."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "An obstacle?"
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "They were beginning to question the journey. Their destination. My authority."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "So you made me forget everything to keep them quiet?"
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "I maintained order."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "conductor",
+                    "msg": "There is a difference"
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "Not to me."
+                },
+                {
+                    "type": "update",
+                    "key": "conductor-state",
+                    "value" : "confrontation"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "conductor",
+                    "msg": "Very well. I suppose you have questions."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "conductor",
+                    "msg": "You always do."
+                }
+            ],
+            "else": [
+                {
+                    "type": "msg",
+                    "spkr": "conductor",
+                    "msg": "Good evening, passenger."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "can you tell me what's happening with this train?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "conductor",
+                    "msg": "Everything is proceeding as intended."
+                },
+                {
+                    "type" : "msg",
+                    "text" : "you",
+                    "msg": "When will we arrive?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "conductor",
+                    "msg": "When the journey is complete."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "conductor",
+                    "msg": "For now, I suggest you return to the passenger carriages."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "conductor",
+                    "msg": "There is nothing here that requires your attention."
+                }
+            ]
+        }
+    ],
+    "confrontation": [
+        {
+            "type": "msg",
+            "spkr": "conductor",
+            "msg": "What is it you wish to know?"
+        },
+        {
+            "type": "choice",
+            "opts": {
+                "What exactly is this train?": [
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "A passengerr train. Surely that's apparent."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Then where did we depart from? Where are we supposed to arrive?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "Each passenger has their own destination."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Then why hasn't anyone reached theirs?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "There have been complications."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "What kind of complications?"
+                    },   
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "This train doesn't operate on a conventional schedule."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "It cannot reach its destination while a passenger's journey remains incomplete."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "And whose journey is incomplete?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "Yours."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "Because you erased my memories?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "I had anticipated a different outcome."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "So everyone is still here because of what you did to me?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "That was not my intention."
+                    }
+                ],
+                "Why did you erase my memories?": [
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "You were becoming increasingly distruptive."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "I was asking questions."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "Questions that encouraged others to resist my instructions."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "You were afraid of losing control."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "Control is necessary to maintain order."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "You could have told us the truth."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "The truth would have encouraged furhter resistance."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "So you decided it was easier to silence me."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "At the time, it seemed the most effective solution."
+                    }
+                ],
+                "Why can't the passengers leave?": [
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "The passengers are not ready to leave."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "Who decides when they're ready?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "I do."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "And how long have you been deciding that?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "For as long as necessary."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "Arthur doesn't how long he's been here. Elias is terrified of you."
+                    },
+                    {
+                        "type": "msg",
+		                "spkr": "you",
+		                "msg": "You're not helping them. You're keeping them here."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "You misunderstand my responsibilities."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Then explain them."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "I ensure that the journey continues."
+                    }
+                ],
+                "Why did you remove my name from the manifest?": [
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "Your previous journey had become problematic."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "I believed a fresh start would resolve the matter."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "You wanted everyone to think I'd disappeared."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "I wanted everyone to resume their journey without further complications."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "You couldn't even let me keep my own identity."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "An identity can be reconstructed."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "You've demonstrated that quite effectively."
+                    }
+                ],
+                "This journey needs to end.": [
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "That is not your deicision to make."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "It shouldn't be yours either."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "You speak as though you understand the nature of this journey."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "I understand that you've been keeping everyone here."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "You hide the truth, frighten the passengers, and erase the memories of anyone who challenges you."
+                    },
+                    {
+                       "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "Everything I have done has been necessary." 
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "For the continuation of this journey."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "That's the problem. You don't want it to end."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "..."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "This train was supposed to take us somewhere. Instead, you've made sure we never arrive."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "Without this journey, I have no purpose."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "So you've been keeping us here because you're afraid of what happens when it's over?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "You cannot possibly understand."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Maybe, I can't."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "But that doesn't give  you the right to decide what happens to everyone else."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "And what would you have me do?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Let us go."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg": "You don't even know what awaits you beyond this train."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Neither do you."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "But we deserve the chance to find out."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg":  "..."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg":  "I had almost forgotten what it meant to arrive somewhere."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg":  "Then perhaps it's time you remembered."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg":  "Very well."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg":  "We're finally going to stop?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg":  "Yes."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg":  "You should prepare yourself for arrival."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg":  "What happens to you?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg":  "For once, I don't know."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "conductor",
+                        "msg":  "Thank you for traveling with us."
+                    },
+                    {
+                        "type": "update",
+                        "key": "conductor-state",
+                        "value": "finished"
+                    }
+                ]
+            }
+        }
+    ],
+    "finished": [
+        {
+            "type": "msg",
+            "spkr": "conductor",
+            "msg":  "We've reached our final destination"
+        },
+        {
+            "type": "msg",
+            "spkr": "conductor",
+            "msg":  "You are free to leave."
+        }
+    ]
+}

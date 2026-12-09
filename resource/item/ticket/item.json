@@ -1,0 +1,10 @@
+{
+    "name": "Ticket",
+    "desc": "<description>",
+    "pickup": [
+        {
+            "type": "narration",
+            "msg": "Got Ticket"
+        }
+    ]
+}

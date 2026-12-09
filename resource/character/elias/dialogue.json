@@ -173,8 +173,694 @@
                         "spkr": "elias",
                         "msg": "Why does it matter, anyway?"
                     }
+                ],
+                "Have you noticed anything unusual?" : [
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Unusual? No. Nothing at all."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "You seem nervous."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Do I?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "I'm just tired. I haven't been sleeping particularly well."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "you",
+                        "msg": "Is something bothering you?"
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "No, no. Everything is perfectly fine."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Could we talk about something else?"
+                    }
+                ],
+                "Can I ask about a ticket I found?": [
+                    {
+                        "type": "if",
+                        "key": "got-ticket",
+                        "value": "true",
+                        "then": [
+                            {
+                                "type":"msg",
+                                "spkr": "you",
+                                "msg": "I found this ticket in the previous car."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Arthur told me it belongs to Compartment 03."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Compartment 03? Where did you get that?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Between the seats in the previous car."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "But that shouldn't be there..."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "What do you mean?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Nothing! I just meant that someone must have dropped it."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Do you know who it belongs to?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Yes. Well, no. Not personally."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "That passenger already left."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Left? Where?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "At the previous station, naturally."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "That's strange. Arthur told me this train hasn't stopped. "
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "He said that?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Well, perhaps he was asleep. He's an elderly man, after all."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Did you actually see the passenger leave?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Yes. I saw them..."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "I mean, I assumed they'd left. Their compartment was empty."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "So you didn't see them leave?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Why are you asking me all these questions?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "I'm just trying to understand what's happening."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Well, perhaps some things are better left alone."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Can you at least tell me where Compartment 03 is?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "The sleeper car. Just ahead."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "But you won't be able to get inside. It's locked."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Is there a key somewhere?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "There might be a spare in the service drawer near the counter."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Not that I'm suggesting you should open it!"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Thank you, Elias"
+                            },
+                            { 
+                                "type":"msg",
+                                "spkr": "elias",
+                                "msg": "Wait."
+                            },
+                            {
+                                "type":"msg",
+                                "spkr": "elias",
+                                "msg": "If anyone asks, you didn't hear about the key from me. ALright?"
+                            },
+                            {
+                                "type":"msg",
+                                "spkr": "you",
+                                "msg": "Why?"
+                            },
+                            {
+                                "type":"msg",
+                                "spkr": "elias",
+                                "msg": "I don't want any trouble. That's all."
+                            },
+                            {
+                                "type":"update",
+                                "key": "elias-state",
+                                "value": "waiting-for-manifest"
+                            }
+                        ],
+                        "else": [
+                            {
+                                "type":"msg",
+                                "spkr": "elias",
+                                "msg": "A ticket? What ticket?"
+                            },
+                            {
+                                "type":"msg",
+                                "spkr": "elias",
+                                "msg": "Perhaps you should speak with the gentleman in the previous car. I wouldn't know anything about it."
+                            }
+                        ]
+                    }
+                ],
+                "I'll speak with you later.": [
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Right. Of course."
+                    },
+                    {
+                        "type": "msg",
+                        "spkr": "elias",
+                        "msg": "Do be careful, won't you?"
+                    }
                 ]
             }
+        }
+    ],
+    "waiting-for-manifest": [
+        {
+            "type":"if",
+            "key": "got-manifest",
+            "value": "true",
+            "then": [
+                {
+                    "type":"if",
+                    "key": "authur-state",
+                    "value": "final-interaction",
+                    "then": [
+                        {
+                            "type":"msg",
+                            "spkr": "you",
+                            "msg": "Elias, we need to talk."
+                        },
+                        {
+                            "type":"msg",
+                            "spkr": "elias",
+                            "msg": "Oh dear...What happened?"
+                        },
+                        {
+                            "type":"msg",
+                            "spkr": "you",
+                            "msg": "I found a passenger manifest inside Compartment 03."
+                        },
+                        {
+                            "type":"msg",
+                            "spkr": "elias",
+                            "msg": "You actually went inside?"
+                        },
+                        {
+                            "type":"msg",
+                            "spkr": "you",
+                            "msg": "Someone obscured the name of the passenger assigned to that compartment"
+                        },
+                        {
+                            "type":"msg",
+                            "spkr": "elias",
+                            "msg": "I wouldn't know anything about that."
+                        },
+                        {
+                            "type":"msg",
+                            "spkr": "you",
+                            "msg": "I also spoke with Arthur again."
+                        },
+                        {
+                            "type":"msg",
+                            "spkr": "you",
+                            "msg": "He remembers seeing me aboard this train before I lost my memories "
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "He remembers you?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "Yes. And I'm beginning to think the missing passenger never left. "
+
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "I already told you what happened."
+
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "You told me they got off at the previous station."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "But  there wasn't a previous station, was there?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "Please. I really don't think we should be discussing this."
+                        },
+                        {
+                            "type": "choice",
+                            "opts": {
+                                "Please, I need you to tell me the truth.": [
+                                    {
+                                        "type": "msg",
+                                        "spkr": "elias",
+                                        "msg": "You don't understand what you're asking of me."
+                                    },
+                                    {
+                                        "type": "msg",
+                                        "spkr": "you",
+                                        "msg": "THen help me understand."
+                                    },
+                                    {
+                                        "type": "msg",
+                                        "spkr": "elias",
+                                        "msg": "I was only trying to protect myself."
+                                    }
+                                ],
+                                "I know you're hiding something.": [
+                                    {
+                                        "type": "msg",
+                                        "spkr": "elias",
+                                        "msg": "Keep your voice down!"
+                                    },
+                                    {
+										"type": "msg",
+										"spkr": "elias",
+										"msg": "You have no idea what could happen if she hears you."
+									},
+                                    {
+                                        "type": "msg",
+                                        "spkr": "you",
+                                        "msg": "The Conductor?"
+                                    },
+                                    {
+                                        "type": "msg",
+                                        "spkr": "elias",
+                                        "msg": "Who else?"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "Alright. Alright..."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "There was no previous station."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "The passenger from Comapartment 03 never left the train."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "then what happened to them?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "They were asking questions. Constantly."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "Why hand't we arrived? Where are we going? Why couldn't anyone remember boarding? "
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "The same sorts of questions you've been asking me."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "What happened next?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "They decided to confront the Conductor."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "I told them it was a terrible idea. I told them to leave it alone."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "But they wouldn't listen."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "Did you see what happened when they confronted her?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "No. Not exactly."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "Some time later, I saw the Conductor bringing someone back through this car. "
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "They weren't responding. Not even when she spoke to them."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "She took them toward the first passenger car."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "Did you recognize them?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "I didn't get a good look at their face."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "I was too frightened to look directly at them."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "Why didn't you tell anyone?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "Because she saw me!"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "She knew I'd witnessed it."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "She looked straight at me and told me to return to my seat."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "So I did. I didn't ask questions. I didn't tell anyone."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "And you pretended the passenger had gotten off."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "I thought that if I kept quiet, she'd leave me alone."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "I didn't want whatever happened to that passenger to happen to me."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "I know it was cowardly."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "I've thought about it ever since."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "Do you know anyone who might know more?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "The woman in the sleeper car."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "She spent quite a lot of time with that passenger."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "If anyone knows what happened before they confronted the Conductor, it's her."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "I'll speak with her." 
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "You're going to confront the Conductor too, aren't you?"
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "you",
+                            "msg": "I need answers, Elias."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "That's what the other passenger said."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "Please be careful. I don't want to watch it happen again."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "And...I'm sorry I lied to you."
+                        },
+                        {
+                            "type": "update",
+                            "key": "elias-state",
+                            "value": "finished"
+                        }
+                    ],
+                    "else": [
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "A passenger manifest? Why are you showing that to me?"
+                        },
+                        {
+                            "type":"msg",
+                            "spkr": "elias",
+                            "msg": "Perhaps you should speak with Arthur first."
+                        },
+                        {
+                            "type": "msg",
+                            "spkr": "elias",
+                            "msg": "He's been here a while. I'm sure he'd be more helpful than I would."
+                        }
+                    ]      
+                } 
+            ],
+            "else": [
+                {
+                    "type": "msg",
+                    "spkr": "elias",
+                    "msg": "You're back already? Nothing happened, did it?"
+                },
+                {
+                    "type": "choice",
+                    "opts": {
+                        "Where are the spare key again?": [
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "The service drawer near the counter."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Just remember what I said. I didn't tell you about it."
+                            }
+                        ],
+                        "Are you sure the passenger left?": [
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Yes. Well...as sure as I can be."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Must we keep talking about this?"
+                            }
+                        ],
+                        "Do you know Vivienne?": [
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "THe woman in the sleeper car?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "We've spoken a few times. Nothing important."
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "you",
+                                "msg": "Does she know anything about the mising passenger?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "She might. You should ask her yourself."
+                            }
+                        ],
+                        "I'll keep investigating.": [
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "You really aren't going to give up, are you?"
+                            },
+                            {
+                                "type": "msg",
+                                "spkr": "elias",
+                                "msg": "Just be careful. Please."
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "finished": [
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "Oh, it's you. Thank goodness."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "I've told you everything I know. I promise."
+        },
+        {
+            "type": "msg",
+            "spkr": "elias",
+            "msg": "I wish I'd been brave enough to say something sooner."
+        },
+        {
+             "type": "msg",
+            "spkr": "elias",
+            "msg": "Perhaps then we wouldn't still be here."
+        },
+        {
+             "type": "msg",
+            "spkr": "elias",
+            "msg": "I hope you find the answers you're looking for."
         }
     ]
 }

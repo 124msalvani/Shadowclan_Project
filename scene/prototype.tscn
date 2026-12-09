@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bxdflv0ahbq8k" path="res://resource/graphic/cabin-one-bg.png" id="1_wtcfe"]
 [ext_resource type="Script" uid="uid://cv20q3ad8btir" path="res://script/CameraController.cs" id="2_0e48y"]
+[ext_resource type="Script" uid="uid://djx2clwkggvul" path="res://script/PrototypeDialogueLoader.cs" id="3_wb65u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
@@ -23,5 +24,12 @@ texture = ExtResource("1_wtcfe")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=231939170 node_paths=PackedStringArray("backgroundCollider")]
 position = Vector2(841.605, 457.09)
+limit_left = 7
+limit_top = 6
+limit_right = 1675
+limit_bottom = 801
 script = ExtResource("2_0e48y")
 backgroundCollider = NodePath("../Background Collider/CollisionShape2D")
+
+[node name="PrototypeDialogueLoader" type="Node" parent="." unique_id=886783112]
+script = ExtResource("3_wb65u")
