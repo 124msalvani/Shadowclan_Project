@@ -14,6 +14,10 @@ config/name="Shadowclan_Project"
 run/main_scene="uid://mqy0pnj7bh3n"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 
+[audio]
+
+buses/default_bus_layout="uid://cvh7fig6d4ir0"
+
 [autoload]
 
 JsonLoader="*uid://cl2aprfa6nhhg"

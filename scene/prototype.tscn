@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bxdflv0ahbq8k" path="res://resource/graphic/cabin-one-bg.png" id="1_wtcfe"]
 [ext_resource type="Script" uid="uid://cv20q3ad8btir" path="res://script/CameraController.cs" id="2_0e48y"]
 [ext_resource type="Script" uid="uid://djx2clwkggvul" path="res://script/PrototypeDialogueLoader.cs" id="3_wb65u"]
+[ext_resource type="AudioStream" uid="uid://dyc5g7p7u325m" path="res://sound/music/Ambient_Music.mp3" id="4_fca7t"]
 [ext_resource type="PackedScene" uid="uid://bq1dbjog5a25s" path="res://scene/interactable/interactable.tscn" id="4_fca7t"]
 [ext_resource type="Texture2D" uid="uid://cx3rsm1qth6qr" path="res://resource/graphic/arthur.png" id="5_54cmg"]
 [ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="6_etdxq"]
@@ -44,6 +45,11 @@ backgroundCollider = NodePath("../Background Collider/CollisionShape2D")
 [node name="PrototypeDialogueLoader" type="Node" parent="." unique_id=886783112]
 script = ExtResource("3_wb65u")
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1247466830]
+stream = ExtResource("4_fca7t")
+volume_db = 10.0
+autoplay = true
+parameters/looping = false
 [node name="Interactable" parent="." unique_id=1460426729 node_paths=PackedStringArray("Sprite", "ClickArea") instance=ExtResource("4_fca7t")]
 position = Vector2(389, 455)
 Sprite = NodePath("Sprite2D")
