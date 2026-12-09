@@ -1,0 +1,58 @@
+/*******************************************************************/
+/* Filename: DialogueInterface.cs */
+/* Author: Jasper Thompson */
+/* Creation Date: Decemeber 07, 2026 */
+/* Last Modified: Decemeber 07, 2026 */
+/* Due Date: Decemeber 14, 2026 */
+/* Course: CPSC320-020 */
+/* Professor Name: Professor Jacklitsch */
+/* Assignment: Project 2: Group Project - A Dialogic Adventure */
+/* Purpose: Handles ui dialogue display connected to dialogue nodes */
+/*******************************************************************/
+using Godot;
+using System;
+
+public partial class DialogueInterface : Control
+{
+    [Export] private TextureRect _charPortrait;
+    [Export] private Button _namePlate;
+    [Export] private Label _dialogueText;
+    
+    public void DisplayDialogue(DialogueNode dNode)
+    {
+        dNode.Match(
+            msg =>
+            {
+                //_charPortrait.Texture = Story.Instance.Characters[msg.Speaker].Portrait;
+                _charPortrait.Show();
+
+                _namePlate.Show();
+                _namePlate.Text = msg.Alias ?? Story.Instance.GetCharacterName(msg.Speaker); 
+
+                _dialogueText.Text = msg.Msg;
+            },
+
+            narration =>
+            {
+                _charPortrait.Hide();
+                _namePlate.Hide();
+                _dialogueText.Text = narration.Msg;
+            },
+
+            choice =>
+            {
+                //handle choices 
+            },
+
+            update =>
+            {
+                //handle updates
+            },
+
+            if_ =>
+            {
+                //if case
+            }
+        );
+    }
+}
