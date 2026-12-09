@@ -12,15 +12,16 @@ size = Vector2(54.3974, 25.895767)
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Background Collider" unique_id=300607565]
-position = Vector2(839.9998, 402.49982)
-scale = Vector2(30.699995, 30.699995)
+position = Vector2(840, 402)
+scale = Vector2(30.699993, 30.699993)
 shape = SubResource("RectangleShape2D_lm58m")
 
 [node name="CabinOneBg" type="Sprite2D" parent="." unique_id=1253782757]
-position = Vector2(841.625, 400.715)
+position = Vector2(840, 402)
 scale = Vector2(5, 5)
 texture = ExtResource("1_wtcfe")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=231939170]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=231939170 node_paths=PackedStringArray("backgroundCollider")]
 position = Vector2(841.605, 457.09)
 script = ExtResource("2_0e48y")
+backgroundCollider = NodePath("../Background Collider/CollisionShape2D")
