@@ -40,12 +40,10 @@ public partial class Story : Node
 		}
 		string[] itemIds = ["key", "photo", "ticket"];
 		foreach (string itemId in itemIds) {
-			// UNCOMMENT WHEN ALL THE ITEM JSONS HAVE BEEN WRITTEN!
 			ItemData iData = JSONLoader.Instance.GetItemData(itemId);
 			Items.Add(itemId, iData);
 			State.Add($"got-{itemId}", "false");
 		}
-		// UNCOMMENT WHEN story.json HAS BEEN WRITTEN!
 		foreach (var (key, value) in JSONLoader.Instance.GetStoryStateInitializers())
 			State.Add(key, value);
 	}
@@ -59,8 +57,8 @@ public partial class Story : Node
 		return Characters[characterID].Name;
 	}
 
-	// Called every frame. 'delta' is the elapsed time since the previous frame.
-	public override void _Process(double delta)
+	public Texture2D GetCharacterPortait(string characterID)
 	{
+		return Characters[characterID]?.Portrait ?? Characters["you"].Portrait;
 	}
 }

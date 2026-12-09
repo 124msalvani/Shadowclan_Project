@@ -23,7 +23,7 @@ public partial class DialogueInterface : Control
         dNode.Match(
             msg =>
             {
-                //_charPortrait.Texture = Story.Instance.Characters[msg.Speaker].Portrait;
+                _charPortrait.Texture = Story.Instance.GetCharacterPortait(msg.Speaker);
                 _charPortrait.Show();
 
                 _namePlate.Show();
