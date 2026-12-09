@@ -37,8 +37,8 @@ public partial class PauseMenu : Control
 
         _pauseButton.ButtonUp += TogglePause;
 
-        _volumeSlider.Value = GlobalVariables.GameVolume;
-        UpdateVolume(GlobalVariables.GameVolume);
+        // _volumeSlider.Value = GlobalVariables.GameVolume;
+        // UpdateVolume(GlobalVariables.GameVolume);
 
         _volumeSlider.ValueChanged += UpdateVolume;
 
@@ -91,8 +91,8 @@ public partial class PauseMenu : Control
     //#   contrary to Godot's engine's tips (likely a GDScript/C# difference)
     public void UpdateVolume(double newVolume)
     {
-        GlobalVariables.GameVolume = (float)newVolume;
-        AudioServer.SetBusVolumeDb(AudioServer.GetBusIndex("Master"), GlobalVariables.GameVolume);
+        // GlobalVariables.GameVolume = (float)newVolume;
+        // AudioServer.SetBusVolumeDb(AudioServer.GetBusIndex("Master"), GlobalVariables.GameVolume);
     }
 
     /* 

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://upnlsjskaj26"]
+
+[ext_resource type="Script" uid="uid://bj3vgym0nrten" path="res://script/Interactable/Door.cs" id="1_y1sql"]
+
+[node name="Door" type="Node2D" unique_id=1908640594]
+script = ExtResource("1_y1sql")
