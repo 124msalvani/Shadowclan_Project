@@ -3,10 +3,14 @@ using System;
 
 public partial class SceneChange : Node
 {
+    [Export]
+    private AudioStream _doorAudio;
+
+    //collisionPosition needs to get replaced with the door's position?
     /*
-     * OneshotAudio destroySFX = new OneshotAudio();
-                        GetTree().CurrentScene.AddChild(destroySFX);
-                        destroySFX.InitializeObject(_impactAudio, collisionPosition, 100);
+     * OneshotAudio doorSFX = new OneshotAudio();
+                        GetTree().CurrentScene.AddChild(doorSFX);
+                        doorSFX.InitializeObject(doorSFX, collisionPosition, 100);
      * 
      * 
      * 

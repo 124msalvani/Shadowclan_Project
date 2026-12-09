@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://upnlsjskaj26"]
+
+[ext_resource type="Script" uid="uid://br0jegrck4676" path="res://script/SceneChange.cs" id="1_i7qj5"]
+[ext_resource type="Texture2D" uid="uid://0rbw5st1vw7x" path="res://resource/graphic/door.png" id="1_y5pye"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ghci8"]
+size = Vector2(32, 60)
+
+[node name="Door" type="Area2D" unique_id=1744220873]
+script = ExtResource("1_i7qj5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1634225038]
+texture = ExtResource("1_y5pye")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1057399561]
+shape = SubResource("RectangleShape2D_ghci8")
+
+[node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=560064737]
+current = true
