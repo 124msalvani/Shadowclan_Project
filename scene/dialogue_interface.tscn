@@ -1,15 +1,20 @@
 [gd_scene format=3 uid="uid://cxb7yovk0p4p1"]
 
+[ext_resource type="Script" uid="uid://dx7ge3cip5bod" path="res://script/DialogueInterface.cs" id="1_0hlbv"]
 [ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_ucdm4"]
 [ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="2_e31s7"]
 
-[node name="DialogueInterface" type="Control" unique_id=574923180]
+[node name="DialogueInterface" type="Control" unique_id=574923180 node_paths=PackedStringArray("_charPortrait", "_namePlate", "_dialogueText")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_0hlbv")
+_charPortrait = NodePath("CharPortrait/TextureRect")
+_namePlate = NodePath("NamePlate")
+_dialogueText = NodePath("TextBox/MarginContainer/Label")
 
 [node name="CharPortrait" type="PanelContainer" parent="." unique_id=1161882849]
 layout_mode = 1
