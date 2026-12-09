@@ -43,7 +43,7 @@
 		{
 			"type":"msg",
 			"spkr": "you",
-			"msg": "I;m trying to figure out what's going on with this train."
+			"msg": "I'm trying to figure out what's going on with this train."
 		},
 		{
 			"type": "msg",
@@ -53,7 +53,7 @@
 		{
 			"type": "msg",
 			"spkr": "you",
-			"msg": "I woke up without any memory of baording."
+			"msg": "I woke up without any memory of boarding."
 		},
 		{
 			"type": "msg",
@@ -370,7 +370,7 @@
 							{
 								"type":"msg",
 								"spkr": "elias",
-								"msg": "If anyone asks, you didn't hear about the key from me. ALright?"
+								"msg": "If anyone asks, you didn't hear about the key from me. Alright?"
 							},
 							{
 								"type":"msg",
@@ -493,7 +493,7 @@
 						{
 							"type": "msg",
 							"spkr": "you",
-							"msg": "But  there wasn't a previous station, was there?"
+							"msg": "But, there wasn't a previous station, was there?"
 						},
 						{
 							"type": "msg",
@@ -773,7 +773,7 @@
 				{
 					"type": "choice",
 					"opts": {
-						"Where are the spare key again?": [
+						"Where is the spare key again?": [
 							{
 								"type": "msg",
 								"spkr": "elias",
