@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://50ecl3uvavmv"]
+
+[ext_resource type="Texture2D" uid="uid://cbhqff87s1pyo" path="res://resource/item/photo/portrait.png" id="1_6mfq3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vmj7y"]
+size = Vector2(15, 14)
+
+[node name="PhotoItem" type="StaticBody2D" unique_id=898734290]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=124360859]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_vmj7y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1703056382]
+texture_filter = 1
+texture = ExtResource("1_6mfq3")

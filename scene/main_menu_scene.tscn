@@ -32,7 +32,6 @@ grow_vertical = 2
 theme = ExtResource("2_diqvd")
 
 [node name="MainMenu" type="TextureRect" parent="MenuBg" unique_id=237998006]
-visible = false
 layout_mode = 2
 
 [node name="ButtonManager" type="Control" parent="MenuBg/MainMenu" unique_id=836762208]
@@ -84,6 +83,7 @@ theme_override_font_sizes/font_size = 33
 text = "Exit"
 
 [node name="OptionsMenu" type="TextureRect" parent="MenuBg" unique_id=449443932]
+visible = false
 layout_mode = 2
 
 [node name="OptionsLabel" type="Label" parent="MenuBg/OptionsMenu" unique_id=508511897]
