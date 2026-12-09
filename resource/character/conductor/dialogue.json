@@ -7,157 +7,157 @@
             "then" : [
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "Good evening. Is there something I can assist you with?"
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "I think you know why I'm here."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "I'm afraid you'll have to be more specific."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "Compartment 03."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "Ah."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "I had hoped you would enjoy a more peaceful journey this time."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "This time?"
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "You've always been rather persistent."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "You remember me."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "Naturally. It is my responsibility to know my passengers."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "Then you know what happened to me."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "I know that you caused quite a disturbance during your previous visit."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "Because I wanted to know why this train wouldn't stop?"
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "Among other things."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "I woke up in the passenger car without any memories."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "My name was removed from the manifest. Nobody would tell me what happened."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "And yet here you are."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "Perfectly unharmed."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "You call this unharmed?"
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "I call it an opportunity to begin again."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "I didn't ask for that."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "No. You didn't."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "But sometimes passengers require assistance understanding what is best for them."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "You took my memories."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "I removed an obstacle."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "An obstacle?"
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "They were beginning to question the journey. Their destination. My authority."
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "So you made me forget everything to keep them quiet?"
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "I maintained order."
                 },
                 {
                     "type" : "msg",
-                    "text" : "conductor",
+                    "spkr" : "conductor",
                     "msg": "There is a difference"
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "Not to me."
                 },
                 {
@@ -184,7 +184,7 @@
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "can you tell me what's happening with this train?"
                 },
                 {
@@ -194,7 +194,7 @@
                 },
                 {
                     "type" : "msg",
-                    "text" : "you",
+                    "spkr" : "you",
                     "msg": "When will we arrive?"
                 },
                 {
@@ -228,7 +228,7 @@
                     {
                         "type": "msg",
                         "spkr": "conductor",
-                        "msg": "A passengerr train. Surely that's apparent."
+                        "msg": "A passenger train. Surely that's apparent."
                     },
                     {
                         "type": "msg",

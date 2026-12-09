@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://blogqygigo84l" path="res://script/MainMenuScene.cs" id="1_l44du"]
 [ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="2_diqvd"]
 [ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="3_ktfc4"]
+[ext_resource type="AudioStream" uid="uid://beduplam8l4q0" path="res://sound/music/Main_Menu_Music.mp3" id="4_pbhex"]
 
 [node name="MainMenuScene" type="Control" unique_id=1306167864 node_paths=PackedStringArray("_startButton", "_optionsButton", "_creditsButton", "_homeButton", "_homeButton1", "_exitButton", "_mainMenu", "_optionsMenu", "_creditsMenu")]
 layout_mode = 3
@@ -247,3 +248,9 @@ grow_vertical = 2
 theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 23
 text = "How to PLay?"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1668746322]
+stream = ExtResource("4_pbhex")
+volume_db = 10.0
+autoplay = true
+parameters/looping = false

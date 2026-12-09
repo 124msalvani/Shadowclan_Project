@@ -28,7 +28,7 @@ public partial class CameraController : Camera2D
     
     public override void _Process(double delta)
     {
-        GD.Print(GetViewport().GetMousePosition());
+        // GD.Print(GetViewport().GetMousePosition());
         //#Citation: Google Search: godot 2d c# get dimensions of an area2d with a collider
         //Getting BackgroundCollider for border
         RectangleShape2D rectangle = (RectangleShape2D)backgroundCollider.Shape;
