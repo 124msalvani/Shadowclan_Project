@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://bcsnmleck62uh"]
+
+[ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_me6vf"]
+[ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="2_cq4tv"]
+
+[node name="PauseMenu" type="Control" unique_id=2012677213]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1965843256]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_me6vf")
+
+[node name="PauseMenu" type="TextureRect" parent="PanelContainer" unique_id=493589293]
+layout_mode = 2
+
+[node name="PausedLabel" type="Label" parent="PanelContainer/PauseMenu" unique_id=1405027083]
+layout_mode = 0
+offset_top = 27.0
+offset_right = 1152.0
+offset_bottom = 82.0
+theme_override_fonts/font = ExtResource("2_cq4tv")
+theme_override_font_sizes/font_size = 43
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="VolumeLabel" type="Label" parent="PanelContainer/PauseMenu" unique_id=1993555581]
+layout_mode = 0
+offset_top = 254.0
+offset_right = 1152.0
+offset_bottom = 296.0
+theme_override_fonts/font = ExtResource("2_cq4tv")
+theme_override_font_sizes/font_size = 33
+text = "Game Voulme"
+horizontal_alignment = 1
+
+[node name="HSlider" type="HSlider" parent="PanelContainer/PauseMenu" unique_id=1899430375]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 318.0
+offset_right = 1044.0
+offset_bottom = 334.0
+rounded = true
+
+[node name="ResumeButton" type="Button" parent="PanelContainer/PauseMenu" unique_id=2038381846]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -410.5
+offset_top = -196.0
+offset_right = -67.5
+offset_bottom = -96.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_cq4tv")
+theme_override_font_sizes/font_size = 33
+text = "Resume"
+
+[node name="HomeButton" type="Button" parent="PanelContainer/PauseMenu" unique_id=356567929]
+layout_mode = 0
+offset_left = 657.0
+offset_top = 436.0
+offset_right = 1006.0
+offset_bottom = 537.0
+theme_override_fonts/font = ExtResource("2_cq4tv")
+theme_override_font_sizes/font_size = 33
+text = "Home"
