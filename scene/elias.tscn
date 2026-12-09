@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://d3a5226d3l8qj"]
-
-[ext_resource type="Texture2D" uid="uid://bv57j20dk7b0j" path="res://resource/graphic/elias.png" id="1_wathc"]
-
-[node name="Sprite2D" type="Sprite2D" unique_id=576115153]
-texture = ExtResource("1_wathc")

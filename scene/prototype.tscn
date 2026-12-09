@@ -3,9 +3,19 @@
 [ext_resource type="Texture2D" uid="uid://bxdflv0ahbq8k" path="res://resource/graphic/cabin-one-bg.png" id="1_wtcfe"]
 [ext_resource type="Script" uid="uid://cv20q3ad8btir" path="res://script/CameraController.cs" id="2_0e48y"]
 [ext_resource type="Script" uid="uid://djx2clwkggvul" path="res://script/PrototypeDialogueLoader.cs" id="3_wb65u"]
+[ext_resource type="PackedScene" uid="uid://bq1dbjog5a25s" path="res://scene/interactable/interactable.tscn" id="4_fca7t"]
+[ext_resource type="Texture2D" uid="uid://cx3rsm1qth6qr" path="res://resource/graphic/arthur.png" id="5_54cmg"]
+[ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="6_etdxq"]
+[ext_resource type="Texture2D" uid="uid://bv57j20dk7b0j" path="res://resource/graphic/elias.png" id="7_5rs4h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_70jle"]
+size = Vector2(247, 280)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_70jle"]
+radius = 149.00336
 
 [node name="Gym" type="Node2D" unique_id=1741983676]
 
@@ -33,3 +43,36 @@ backgroundCollider = NodePath("../Background Collider/CollisionShape2D")
 
 [node name="PrototypeDialogueLoader" type="Node" parent="." unique_id=886783112]
 script = ExtResource("3_wb65u")
+
+[node name="Interactable" parent="." unique_id=1460426729 node_paths=PackedStringArray("Sprite", "ClickArea") instance=ExtResource("4_fca7t")]
+position = Vector2(389, 455)
+Sprite = NodePath("Sprite2D")
+ClickArea = NodePath("Area2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="Interactable" unique_id=1939876487]
+position = Vector2(58.00001, 13.000008)
+scale = Vector2(4.4062495, 3.9861112)
+texture = ExtResource("5_54cmg")
+
+[node name="Area2D" type="Area2D" parent="Interactable" unique_id=1069114280]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactable/Area2D" unique_id=770280944]
+position = Vector2(38, 6)
+shape = SubResource("RectangleShape2D_70jle")
+
+[node name="Character" parent="." unique_id=573232257 node_paths=PackedStringArray("Sprite", "ClickArea") instance=ExtResource("6_etdxq")]
+position = Vector2(1160, 435)
+CharacterID = "arthur"
+Sprite = NodePath("Elias")
+ClickArea = NodePath("Area2D")
+
+[node name="Elias" type="Sprite2D" parent="Character" unique_id=942846051]
+position = Vector2(-12.000015, 5)
+scale = Vector2(7.40625, 7.125)
+texture = ExtResource("7_5rs4h")
+
+[node name="Area2D" type="Area2D" parent="Character" unique_id=1606964052]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Character/Area2D" unique_id=2057510533]
+position = Vector2(-19, 6)
+shape = SubResource("CircleShape2D_70jle")
