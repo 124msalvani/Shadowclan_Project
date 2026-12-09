@@ -17,6 +17,12 @@ public partial class DialogueInterface : Control
     [Export] private TextureRect _charPortrait;
     [Export] private Button _namePlate;
     [Export] private Label _dialogueText;
+
+    public override void _Ready()
+    {
+        var dNode = new DialogueNode.MessageNode("arthur", "Hello");
+        DisplayDialogue(dNode);
+    }
     
     public void DisplayDialogue(DialogueNode dNode)
     {
