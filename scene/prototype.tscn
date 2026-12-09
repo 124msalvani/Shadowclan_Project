@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bxdflv0ahbq8k" path="res://resource/graphic/cabin-one-bg.png" id="1_wtcfe"]
 [ext_resource type="Script" uid="uid://cv20q3ad8btir" path="res://script/CameraController.cs" id="2_0e48y"]
 [ext_resource type="Script" uid="uid://djx2clwkggvul" path="res://script/PrototypeDialogueLoader.cs" id="3_wb65u"]
+[ext_resource type="AudioStream" uid="uid://dyc5g7p7u325m" path="res://sound/music/Ambient_Music.mp3" id="4_fca7t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
@@ -33,3 +34,9 @@ backgroundCollider = NodePath("../Background Collider/CollisionShape2D")
 
 [node name="PrototypeDialogueLoader" type="Node" parent="." unique_id=886783112]
 script = ExtResource("3_wb65u")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1247466830]
+stream = ExtResource("4_fca7t")
+volume_db = 10.0
+autoplay = true
+parameters/looping = false
