@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c7ck6uqkqqy78"]
+
+[ext_resource type="Script" uid="uid://cxdt30u11ixmr" path="res://script/LoadManager.cs" id="1_w6sjl"]
+[ext_resource type="PackedScene" uid="uid://buvipb4b0iy8n" path="res://scene/loading_screen.tscn" id="2_gdgjk"]
+
+[node name="LoadManager" type="Node2D" unique_id=1355460725 node_paths=PackedStringArray("_loadingScreen")]
+script = ExtResource("1_w6sjl")
+_loadingScreen = NodePath("LoadingScreen")
+
+[node name="LoadingScreen" parent="." unique_id=296182862 instance=ExtResource("2_gdgjk")]

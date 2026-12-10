@@ -1,19 +1,24 @@
 [gd_scene format=3 uid="uid://upnlsjskaj26"]
 
-[ext_resource type="Script" uid="uid://br0jegrck4676" path="res://script/SceneChange.cs" id="1_i7qj5"]
+[ext_resource type="Script" uid="uid://bj3vgym0nrten" path="res://script/Interactable/Door.cs" id="1_i7qj5"]
 [ext_resource type="Texture2D" uid="uid://0rbw5st1vw7x" path="res://resource/graphic/door.png" id="1_y5pye"]
+[ext_resource type="AudioStream" uid="uid://d0epf2ijqb3dr" path="res://sound/sfx/door_open.mp3" id="2_psa10"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ghci8"]
 size = Vector2(32, 60)
 
-[node name="Door" type="Area2D" unique_id=1744220873]
+[node name="Door" type="Node2D" unique_id=1325559725 node_paths=PackedStringArray("Sprite", "ClickArea")]
 script = ExtResource("1_i7qj5")
+_doorAudio = ExtResource("2_psa10")
+Sprite = NodePath("Sprite2D")
+ClickArea = NodePath("Area2D")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1634225038]
 texture = ExtResource("1_y5pye")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1057399561]
-shape = SubResource("RectangleShape2D_ghci8")
-
 [node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=560064737]
-current = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1136204954]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1057399561]
+shape = SubResource("RectangleShape2D_ghci8")
