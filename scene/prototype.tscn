@@ -3,11 +3,11 @@
 [ext_resource type="Texture2D" uid="uid://bxdflv0ahbq8k" path="res://resource/graphic/cabin-one-bg.png" id="1_wtcfe"]
 [ext_resource type="Script" uid="uid://cv20q3ad8btir" path="res://script/CameraController.cs" id="2_0e48y"]
 [ext_resource type="Script" uid="uid://djx2clwkggvul" path="res://script/PrototypeDialogueLoader.cs" id="3_wb65u"]
-[ext_resource type="AudioStream" uid="uid://dyc5g7p7u325m" path="res://sound/music/Ambient_Music.mp3" id="4_fca7t"]
+[ext_resource type="AudioStream" uid="uid://dyc5g7p7u325m" path="res://sound/music/Ambient_Music.mp3" id="4_7j0t0"]
 [ext_resource type="PackedScene" uid="uid://bq1dbjog5a25s" path="res://scene/interactable/interactable.tscn" id="4_fca7t"]
 [ext_resource type="Texture2D" uid="uid://cx3rsm1qth6qr" path="res://resource/graphic/arthur.png" id="5_54cmg"]
 [ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="6_etdxq"]
-[ext_resource type="Texture2D" uid="uid://bv57j20dk7b0j" path="res://resource/graphic/elias.png" id="7_5rs4h"]
+[ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/door.tscn" id="8_5rs4h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
@@ -15,8 +15,8 @@ size = Vector2(54.3974, 25.895767)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_70jle"]
 size = Vector2(247, 280)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_70jle"]
-radius = 149.00336
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3t06i"]
+size = Vector2(258, 341)
 
 [node name="Gym" type="Node2D" unique_id=1741983676]
 
@@ -46,11 +46,13 @@ backgroundCollider = NodePath("../Background Collider/CollisionShape2D")
 script = ExtResource("3_wb65u")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1247466830]
-stream = ExtResource("4_fca7t")
+stream = ExtResource("4_7j0t0")
 volume_db = 10.0
 autoplay = true
 parameters/looping = false
+
 [node name="Interactable" parent="." unique_id=1460426729 node_paths=PackedStringArray("Sprite", "ClickArea") instance=ExtResource("4_fca7t")]
+visible = false
 position = Vector2(389, 455)
 Sprite = NodePath("Sprite2D")
 ClickArea = NodePath("Area2D")
@@ -67,18 +69,32 @@ position = Vector2(38, 6)
 shape = SubResource("RectangleShape2D_70jle")
 
 [node name="Character" parent="." unique_id=573232257 node_paths=PackedStringArray("Sprite", "ClickArea") instance=ExtResource("6_etdxq")]
-position = Vector2(1160, 435)
+position = Vector2(605, 447)
 CharacterID = "arthur"
-Sprite = NodePath("Elias")
+Sprite = NodePath("Arthur")
 ClickArea = NodePath("Area2D")
 
-[node name="Elias" type="Sprite2D" parent="Character" unique_id=942846051]
-position = Vector2(-12.000015, 5)
-scale = Vector2(7.40625, 7.125)
-texture = ExtResource("7_5rs4h")
+[node name="Arthur" type="Sprite2D" parent="Character" unique_id=942846051]
+position = Vector2(123, 191)
+scale = Vector2(5, 4.81)
+texture = ExtResource("5_54cmg")
 
 [node name="Area2D" type="Area2D" parent="Character" unique_id=1606964052]
+position = Vector2(125.5, 182)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Character/Area2D" unique_id=2057510533]
-position = Vector2(-19, 6)
-shape = SubResource("CircleShape2D_70jle")
+position = Vector2(-23.5, 0)
+shape = SubResource("RectangleShape2D_3t06i")
+
+[node name="LeftDoor" type="Node2D" parent="." unique_id=1016125951]
+scale = Vector2(5, 5)
+
+[node name="Door" parent="LeftDoor" unique_id=1325559725 instance=ExtResource("8_5rs4h")]
+position = Vector2(25, 88.8)
+GoesTo = "res://scene/cabin_two.tscn"
+
+[node name="RightDoor" type="Node2D" parent="." unique_id=1452273461]
+scale = Vector2(5, 5)
+
+[node name="Door" parent="RightDoor" unique_id=1757997615 instance=ExtResource("8_5rs4h")]
+position = Vector2(312, 88.8)

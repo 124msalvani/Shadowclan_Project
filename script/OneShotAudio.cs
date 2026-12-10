@@ -5,8 +5,8 @@
 /*  Last Modified:   10/30/26
 /*  Section: CPSC320 
 /*  Professor Name:  Prof. Jacklitsch
-/*  Assignment: Project 1
-/*  Purpose:	Demonstrate a solid grasp of principles of 2D platformers and pixel art through both design documents and game.
+/*  Assignment: Project 2: Group Project - A Dialogic Adventure */
+/*  Purpose:	
 /********************************************************************************************/
 using Godot;
 using System;
@@ -25,7 +25,7 @@ public partial class OneshotAudio : AudioStreamPlayer2D
     {
         this.Stream = desiredAudio;
         this.MaxDistance = maxDistance;
-        this.Position = audioPosition;
+        this.GlobalPosition = audioPosition;
         this.Bus = "Master";
 
         this.Finished += TerminateObject;
