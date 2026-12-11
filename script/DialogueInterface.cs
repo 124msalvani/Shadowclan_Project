@@ -18,12 +18,18 @@ public partial class DialogueInterface : Control
     [Export] private Button _namePlate;
     [Export] private Label _dialogueText;
 
+    //initializes 
     public override void _Ready()
     {
         var dNode = new DialogueNode.MessageNode("arthur", "Hello");
+
+        DisplayItems();
         DisplayDialogue(dNode);
+
+        Story.Instance.StateChanged += DisplayItems;
     }
     
+    //meat and potatoes display text from json to ui element on screen for player view
     public void DisplayDialogue(DialogueNode dNode)
     {
         dNode.Match(
@@ -60,5 +66,22 @@ public partial class DialogueInterface : Control
                 //if case
             }
         );
+    }
+
+    //Display UI box
+    public void DisplayItem()
+    {
+        if (Story.Instance.State["got-key"] == "true")
+        {
+            _key.Show();
+        }
+        if (Story.Instance.State["got-ticket"] == "true")
+        {
+            _ticket.Show();
+        }
+        if (Story.Instance.State["got-photo"] == "true")
+        {
+            _photo.Show();
+        }
     }
 }
