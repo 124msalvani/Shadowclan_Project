@@ -3,11 +3,11 @@
 /*  Author:  Maggie Salvani
 /*  Major:   Game Development
 /*  Creation Date:   12/9/26
-/*  Last Modified:   12/10/26
+/*  Last Modified:   12/12/26
 /*  Section: CPSC320 
 /*  Professor Name:  Prof. Jacklitsch
 /*  Assignment: Project 2: Group Project - A Dialogic Adventure */
-/*  Purpose:	
+/*  Purpose:	Door interactable to move between scenes.
 /********************************************************************************************/
 
 using Godot;
@@ -21,9 +21,28 @@ public partial class Door : Interactable
     [Export]
     private AudioStream _doorAudio;
 
+    [Export]
+    private AudioStream _lockedAudio;
+
+    [Export]
+    public bool isLocked = false;
+
     public override void OnClicked()
     {
         GD.Print("Door clicked!");
+
+        if (isLocked)
+        {
+            bool hasKey = Story.Instance.State["got-key"] == "true";
+            if (!hasKey)
+            {
+                OneshotAudio doorSFX = new OneshotAudio();
+                GetTree().Root.AddChild(doorSFX);
+                doorSFX.InitializeObject(_lockedAudio, GlobalPosition, 1000);
+                return;
+            }
+            isLocked = false;
+        } 
 
 
         if (!string.IsNullOrEmpty(GoesTo))
@@ -39,7 +58,9 @@ public partial class Door : Interactable
 
         else
         {
-            GD.Print("This door doesn't go anywhere, put a dialogue box that says this or smth.");
+            OneshotAudio doorSFX = new OneshotAudio();
+            GetTree().Root.AddChild(doorSFX);
+            doorSFX.InitializeObject(_lockedAudio, GlobalPosition, 1000);
         }
     }
 }
