@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bj3vgym0nrten" path="res://script/Interactable/Door.cs" id="1_i7qj5"]
 [ext_resource type="Texture2D" uid="uid://0rbw5st1vw7x" path="res://resource/graphic/door.png" id="1_y5pye"]
 [ext_resource type="AudioStream" uid="uid://d0epf2ijqb3dr" path="res://sound/sfx/door_open.mp3" id="2_psa10"]
+[ext_resource type="AudioStream" uid="uid://cv50cjr3vp2fw" path="res://sound/sfx/door_locked.mp3" id="3_2tyue"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ghci8"]
 size = Vector2(32, 60)
@@ -10,6 +11,7 @@ size = Vector2(32, 60)
 [node name="Door" type="Node2D" unique_id=1325559725 node_paths=PackedStringArray("Sprite", "ClickArea")]
 script = ExtResource("1_i7qj5")
 _doorAudio = ExtResource("2_psa10")
+_lockedAudio = ExtResource("3_2tyue")
 Sprite = NodePath("Sprite2D")
 ClickArea = NodePath("Area2D")
 

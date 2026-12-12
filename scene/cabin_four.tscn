@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://ka3xsprkiv"]
+
+[ext_resource type="Texture2D" uid="uid://baq7vp7nf48sv" path="res://resource/graphic/cabin-four-bg.png" id="1_fo03d"]
+[ext_resource type="Script" uid="uid://cv20q3ad8btir" path="res://script/CameraController.cs" id="2_s1ehx"]
+[ext_resource type="Script" uid="uid://djx2clwkggvul" path="res://script/PrototypeDialogueLoader.cs" id="3_4jssn"]
+[ext_resource type="AudioStream" uid="uid://dyc5g7p7u325m" path="res://sound/music/Ambient_Music.mp3" id="4_w0kx7"]
+[ext_resource type="Texture2D" uid="uid://bsw62youxo87q" path="res://resource/graphic/conductor.png" id="7_jn8gq"]
+[ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="7_m5yd4"]
+[ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/door.tscn" id="9_ge0gb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
+size = Vector2(54.3974, 25.895767)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2s8xn"]
+size = Vector2(163.0004, 405)
+
+[node name="Gym" type="Node2D" unique_id=1741983676]
+
+[node name="Background Collider" type="Area2D" parent="." unique_id=2013841706]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Background Collider" unique_id=300607565]
+position = Vector2(840, 402)
+scale = Vector2(30.699993, 30.699993)
+shape = SubResource("RectangleShape2D_lm58m")
+
+[node name="CabinOneBg" type="Sprite2D" parent="." unique_id=1253782757]
+position = Vector2(840, 402)
+scale = Vector2(5, 5)
+texture = ExtResource("1_fo03d")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=231939170 node_paths=PackedStringArray("backgroundCollider")]
+position = Vector2(841.605, 457.09)
+limit_left = 7
+limit_top = 6
+limit_right = 1675
+limit_bottom = 801
+script = ExtResource("2_s1ehx")
+backgroundCollider = NodePath("../Background Collider/CollisionShape2D")
+
+[node name="PrototypeDialogueLoader" type="Node" parent="." unique_id=886783112]
+script = ExtResource("3_4jssn")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1247466830]
+stream = ExtResource("4_w0kx7")
+volume_db = 10.0
+autoplay = true
+parameters/looping = false
+
+[node name="LeftDoor" type="Node2D" parent="." unique_id=1368889409]
+scale = Vector2(5, 5)
+
+[node name="Door" parent="LeftDoor" unique_id=1325559725 instance=ExtResource("9_ge0gb")]
+position = Vector2(25, 88.8)
+
+[node name="RightDoor" type="Node2D" parent="." unique_id=361467637]
+scale = Vector2(5, 5)
+
+[node name="Door" parent="RightDoor" unique_id=90033467 instance=ExtResource("9_ge0gb")]
+position = Vector2(312, 88.8)
+GoesTo = "res://scene/cabin_three.tscn"
+
+[node name="Character" parent="." unique_id=573232257 node_paths=PackedStringArray("Sprite", "ClickArea") instance=ExtResource("7_m5yd4")]
+position = Vector2(1159.9999, 434.99997)
+scale = Vector2(0.99999994, 0.99999994)
+CharacterID = "conductor"
+Sprite = NodePath("Conductor")
+ClickArea = NodePath("Area2D")
+
+[node name="Conductor" type="Sprite2D" parent="Character" unique_id=942846051]
+position = Vector2(-975, 144)
+scale = Vector2(5, 4.81)
+texture = ExtResource("7_jn8gq")
+
+[node name="Area2D" type="Area2D" parent="Character" unique_id=1606964052]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Character/Area2D" unique_id=2057510533]
+position = Vector2(-994.99994, 135.00003)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_2s8xn")
