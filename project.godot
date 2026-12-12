@@ -23,6 +23,7 @@ buses/default_bus_layout="uid://cvh7fig6d4ir0"
 JsonLoader="*uid://cl2aprfa6nhhg"
 Story="*uid://bcje1xdo2q8uo"
 LoadManager="*uid://c7ck6uqkqqy78"
+InventoryGui="*uid://cc3t33dbwl50r"
 
 [display]
 

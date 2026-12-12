@@ -9,6 +9,9 @@
 [ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="7_osalg"]
 [ext_resource type="Texture2D" uid="uid://dducunsg1avjf" path="res://resource/graphic/vivienne.png" id="8_7hmyn"]
 [ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/door.tscn" id="9_3nstl"]
+[ext_resource type="Script" uid="uid://bwsjtrxoeh2hh" path="res://script/Interactable/Interactable.cs" id="10_7hmyn"]
+[ext_resource type="Script" uid="uid://c8klifnskucor" path="res://script/Interactable/Item.cs" id="11_hrmkm"]
+[ext_resource type="Texture2D" uid="uid://cbhqff87s1pyo" path="res://resource/item/photo/portrait.png" id="12_m1ujj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
@@ -18,6 +21,9 @@ size = Vector2(247, 280)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_70jle"]
 radius = 83.00603
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6452k"]
+size = Vector2(29, 27)
 
 [node name="Gym" type="Node2D" unique_id=1741983676]
 
@@ -98,3 +104,27 @@ scale = Vector2(5, 5)
 [node name="Door" parent="RightDoor" unique_id=1052094167 instance=ExtResource("9_3nstl")]
 position = Vector2(312, 88.8)
 GoesTo = "res://scene/cabin_two.tscn"
+
+[node name="PhotoInteractable" type="Node2D" parent="." unique_id=795017627 node_paths=PackedStringArray("Sprite", "ClickArea")]
+position = Vector2(260, 548)
+script = ExtResource("10_7hmyn")
+Sprite = NodePath("../PhotoItem/Sprite2D")
+ClickArea = NodePath("../PhotoItem/Area2D")
+
+[node name="PhotoItem" type="Node2D" parent="." unique_id=349983848 node_paths=PackedStringArray("Sprite", "ClickArea")]
+position = Vector2(260, 548)
+script = ExtResource("11_hrmkm")
+ItemID = "photo"
+Sprite = NodePath("Sprite2D")
+ClickArea = NodePath("Area2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="PhotoItem" unique_id=1592932255]
+position = Vector2(0.49999404, 0.49999404)
+scale = Vector2(1.9375007, 1.9375007)
+texture = ExtResource("12_m1ujj")
+
+[node name="Area2D" type="Area2D" parent="PhotoItem" unique_id=2010054642]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PhotoItem/Area2D" unique_id=804483360]
+position = Vector2(1.5, 0.5)
+shape = SubResource("RectangleShape2D_6452k")

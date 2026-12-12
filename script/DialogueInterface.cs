@@ -18,6 +18,10 @@ public partial class DialogueInterface : Control
     [Export] private Button _namePlate;
     [Export] private Label _dialogueText;
 
+    private Node2D _key;
+    private Node2D _ticket;
+    private Node2D _photo;
+
     //initializes 
     public override void _Ready()
     {
@@ -26,9 +30,9 @@ public partial class DialogueInterface : Control
         DisplayItems();
         DisplayDialogue(dNode);
 
-        Story.Instance.StateChanged += DisplayItems;
+        Story.Instance.StateChanged += (key, value) => DisplayItems();
     }
-    
+
     //meat and potatoes display text from json to ui element on screen for player view
     public void DisplayDialogue(DialogueNode dNode)
     {
@@ -69,7 +73,7 @@ public partial class DialogueInterface : Control
     }
 
     //Display UI box
-    public void DisplayItem()
+    public void DisplayItems()
     {
         if (Story.Instance.State["got-key"] == "true")
         {

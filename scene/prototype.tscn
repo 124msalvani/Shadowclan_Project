@@ -8,6 +8,9 @@
 [ext_resource type="Texture2D" uid="uid://cx3rsm1qth6qr" path="res://resource/graphic/arthur.png" id="5_54cmg"]
 [ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="6_etdxq"]
 [ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/door.tscn" id="8_5rs4h"]
+[ext_resource type="Script" uid="uid://bwsjtrxoeh2hh" path="res://script/Interactable/Interactable.cs" id="9_7j0t0"]
+[ext_resource type="Script" uid="uid://c8klifnskucor" path="res://script/Interactable/Item.cs" id="10_3t06i"]
+[ext_resource type="Texture2D" uid="uid://dlvwh2or66u14" path="res://resource/item/ticket/portrait.png" id="11_xuehf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
@@ -17,6 +20,9 @@ size = Vector2(247, 280)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3t06i"]
 size = Vector2(258, 341)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vmj7y"]
+size = Vector2(114, 58)
 
 [node name="Gym" type="Node2D" unique_id=1741983676]
 
@@ -33,13 +39,14 @@ position = Vector2(840, 402)
 scale = Vector2(5, 5)
 texture = ExtResource("1_wtcfe")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=231939170]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=231939170 node_paths=PackedStringArray("backgroundCollider")]
 position = Vector2(841.605, 457.09)
 limit_left = 7
 limit_top = 6
 limit_right = 1675
 limit_bottom = 801
 script = ExtResource("2_0e48y")
+backgroundCollider = NodePath("../Background Collider/CollisionShape2D")
 
 [node name="PrototypeDialogueLoader" type="Node" parent="." unique_id=886783112]
 script = ExtResource("3_wb65u")
@@ -97,3 +104,26 @@ scale = Vector2(5, 5)
 
 [node name="Door" parent="RightDoor" unique_id=1757997615 instance=ExtResource("8_5rs4h")]
 position = Vector2(312, 88.8)
+
+[node name="ItemInteractable" type="Node2D" parent="." unique_id=275654304 node_paths=PackedStringArray("Sprite", "ClickArea")]
+script = ExtResource("9_7j0t0")
+Sprite = NodePath("../TicketItem/Sprite2D")
+ClickArea = NodePath("../TicketItem/Area2D")
+
+[node name="TicketItem" type="Node2D" parent="." unique_id=1158490528 node_paths=PackedStringArray("Sprite", "ClickArea")]
+position = Vector2(1272, 663)
+script = ExtResource("10_3t06i")
+ItemID = "ticket"
+Sprite = NodePath("Sprite2D")
+ClickArea = NodePath("Area2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="TicketItem" unique_id=734960206]
+position = Vector2(-1.000061, 3.8146973e-06)
+scale = Vector2(8.062499, 7.1875014)
+texture = ExtResource("11_xuehf")
+
+[node name="Area2D" type="Area2D" parent="TicketItem" unique_id=1907105089]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TicketItem/Area2D" unique_id=662160813]
+position = Vector2(-1, 0)
+shape = SubResource("RectangleShape2D_vmj7y")

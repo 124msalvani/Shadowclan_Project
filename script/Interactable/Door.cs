@@ -39,6 +39,7 @@ public partial class Door : Interactable
 
         else
         {
+            //add locked door sound
             GD.Print("This door doesn't go anywhere, put a dialogue box that says this or smth.");
         }
     }
