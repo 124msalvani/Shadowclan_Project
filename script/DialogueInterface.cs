@@ -14,23 +14,16 @@ using System;
 
 public partial class DialogueInterface : Control
 {
+    //dialogue box elements
     [Export] private TextureRect _charPortrait;
     [Export] private Button _namePlate;
     [Export] private Label _dialogueText;
-
-    private Node2D _key;
-    private Node2D _ticket;
-    private Node2D _photo;
 
     //initializes 
     public override void _Ready()
     {
         var dNode = new DialogueNode.MessageNode("arthur", "Hello");
-
-        DisplayItems();
         DisplayDialogue(dNode);
-
-        Story.Instance.StateChanged += (key, value) => DisplayItems();
     }
 
     //meat and potatoes display text from json to ui element on screen for player view
@@ -70,22 +63,5 @@ public partial class DialogueInterface : Control
                 //if case
             }
         );
-    }
-
-    //Display UI box
-    public void DisplayItems()
-    {
-        if (Story.Instance.State["got-key"] == "true")
-        {
-            _key.Show();
-        }
-        if (Story.Instance.State["got-ticket"] == "true")
-        {
-            _ticket.Show();
-        }
-        if (Story.Instance.State["got-photo"] == "true")
-        {
-            _photo.Show();
-        }
     }
 }

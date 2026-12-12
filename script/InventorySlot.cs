@@ -1,19 +1,25 @@
 using Godot;
 using System;
 
-public partial class InventorySlot : PanelContainer
+public partial class InventorySlot : Control
 {
 	private TextureRect _itemIcon;
 
-	public override void _Ready()
+    public override void _Ready()
 	{
-		_itemIcon = GetNode<TextureRect>("SlotIcon");
+		_itemIcon = GetNode<TextureRect>("SlotItem/SlotIcon");
 	}
 
-	public override Variant _GetDragData(Vector2 atPosition) //https://docs.godotengine.org/en/stable/classes/class_control.html#class-control-private-method-get-drag-data
+	//set slot texture 'collect item'
+	public void SetItem(Texture2D slotTexture)
+	{
+		_itemIcon.Texture = slotTexture;
+	}
+
+    public override Variant _GetDragData(Vector2 atPosition) //https://docs.godotengine.org/en/stable/classes/class_control.html#class-control-private-method-get-drag-data
 	{
 		//if nothing in slot dont allow drag
-		if(_itemIcon == null)
+		if(_itemIcon.Texture == null)
 		{
 			return default;
 		}

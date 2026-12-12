@@ -2,6 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://ttcttdmovq4x" path="res://resource/graphic/inventory-box-prototype.png" id="1_mcfc2"]
 [ext_resource type="PackedScene" uid="uid://c3soscc1bg1ow" path="res://scene/inventory_slot.tscn" id="2_mcfc2"]
+[ext_resource type="Script" uid="uid://c56xkhaklw2o6" path="res://script/InventoryController.cs" id="2_xhjcq"]
+[ext_resource type="Texture2D" uid="uid://2v282w54jatb" path="res://resource/item/key/portrait.png" id="3_8uasj"]
+[ext_resource type="Texture2D" uid="uid://dlvwh2or66u14" path="res://resource/item/ticket/portrait.png" id="4_t5mba"]
+[ext_resource type="Texture2D" uid="uid://cbhqff87s1pyo" path="res://resource/item/photo/portrait.png" id="5_pedlg"]
 
 [node name="InventoryGUI" type="Control" unique_id=2123001792]
 layout_mode = 3
@@ -15,33 +19,32 @@ mouse_filter = 2
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1639075026]
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1283062478]
-anchors_preset = 7
+anchors_preset = 5
 anchor_left = 0.5
-anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -243.5
-offset_top = -140.0
-offset_right = 244.0
+offset_left = -243.75
+offset_right = 243.75
+offset_bottom = 140.0
 grow_horizontal = 2
-grow_vertical = 0
 texture = ExtResource("1_mcfc2")
 
-[node name="GridContainer" type="GridContainer" parent="CanvasLayer" unique_id=728685406]
-anchors_preset = 7
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer" unique_id=728685406 node_paths=PackedStringArray("_slotItems")]
+anchors_preset = 5
 anchor_left = 0.5
-anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -227.0
-offset_top = -120.0
-offset_right = 226.0
-offset_bottom = -18.0
+offset_left = -228.5
+offset_top = 18.0
+offset_right = 224.5
+offset_bottom = 120.0
 grow_horizontal = 2
-grow_vertical = 0
 mouse_filter = 2
 theme_override_constants/h_separation = 116
 columns = 4
+script = ExtResource("2_xhjcq")
+_slotItems = [NodePath("InventorySlot"), NodePath("InventorySlot"), NodePath("InventorySlot3"), NodePath("InventorySlot4")]
+_keyItem = ExtResource("3_8uasj")
+_ticketItem = ExtResource("4_t5mba")
+_photoItem = ExtResource("5_pedlg")
 
 [node name="InventorySlot" parent="CanvasLayer/GridContainer" unique_id=278625526 instance=ExtResource("2_mcfc2")]
 layout_mode = 2
