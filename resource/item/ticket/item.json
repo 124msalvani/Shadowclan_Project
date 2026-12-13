@@ -5,6 +5,21 @@
         {
             "type": "narration",
             "msg": "Got Ticket"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "A train ticket?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Compartment 03...Strange, there's no destination listed."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Perhaps Arthur knows who it belongs to."
         }
     ]
 }

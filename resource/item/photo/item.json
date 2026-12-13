@@ -5,6 +5,21 @@
         {
             "type": "narration",
             "msg": "Got Photo"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Wait...Is that me?"
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "I don't remember this being taken."
+        },
+        {
+            "type": "msg",
+            "spkr": "you",
+            "msg": "Maybe Arthur knows something about this."
         }
     ]
 }
