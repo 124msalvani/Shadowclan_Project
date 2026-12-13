@@ -1,20 +1,24 @@
 [gd_scene format=3 uid="uid://cxb7yovk0p4p1"]
 
-[ext_resource type="Script" uid="uid://dx7ge3cip5bod" path="res://script/UI/DialogueInterface.cs" id="1_0hlbv"]
-[ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_ucdm4"]
-[ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="2_e31s7"]
+[ext_resource type="Script" uid="uid://dx7ge3cip5bod" path="res://script/UI/DialogueInterface.cs" id="1_bia8q"]
+[ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="2_5gb1p"]
+[ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="3_qjbl4"]
 
-[node name="DialogueInterface" type="Control" unique_id=574923180 node_paths=PackedStringArray("_charPortrait", "_namePlate", "_dialogueText")]
+[node name="DialogueInterface" type="Control" unique_id=574923180 node_paths=PackedStringArray("_charPortrait", "_namePlate", "_dialogueText", "_nextButton", "_choicesContainer")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_0hlbv")
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_bia8q")
 _charPortrait = NodePath("CharPortrait/TextureRect")
 _namePlate = NodePath("NamePlate")
-_dialogueText = NodePath("TextBox/MarginContainer/Label")
+_dialogueText = NodePath("TextBox/MarginContainer/HBoxContainer/Msg")
+_nextButton = NodePath("TextBox/MarginContainer/HBoxContainer/VBoxContainer/NextButton")
+_choicesContainer = NodePath("TextBox/MarginContainer/HBoxContainer/ChoicesContainer")
 
 [node name="CharPortrait" type="PanelContainer" parent="." unique_id=1161882849]
 layout_mode = 1
@@ -29,7 +33,7 @@ offset_right = -15.0
 offset_bottom = -60.0
 grow_horizontal = 0
 grow_vertical = 0
-theme = ExtResource("1_ucdm4")
+theme = ExtResource("2_5gb1p")
 
 [node name="TextureRect" type="TextureRect" parent="CharPortrait" unique_id=88050943]
 layout_mode = 2
@@ -42,7 +46,7 @@ offset_left = 886.0
 offset_top = 589.0
 offset_right = 1153.0
 offset_bottom = 641.0
-theme = ExtResource("1_ucdm4")
+theme = ExtResource("2_5gb1p")
 disabled = true
 
 [node name="TextBox" type="PanelContainer" parent="." unique_id=1875451060]
@@ -53,7 +57,7 @@ anchor_bottom = 1.0
 offset_top = -136.0
 offset_right = 884.0
 grow_vertical = 0
-theme = ExtResource("1_ucdm4")
+theme = ExtResource("2_5gb1p")
 
 [node name="MarginContainer" type="MarginContainer" parent="TextBox" unique_id=1582374178]
 layout_mode = 2
@@ -62,8 +66,28 @@ theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 8
 theme_override_constants/margin_bottom = 5
 
-[node name="Label" type="Label" parent="TextBox/MarginContainer" unique_id=416315421]
+[node name="HBoxContainer" type="HBoxContainer" parent="TextBox/MarginContainer" unique_id=1923026671]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_e31s7")
+alignment = 2
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="TextBox/MarginContainer/HBoxContainer" unique_id=1131707961]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Msg" type="Label" parent="TextBox/MarginContainer/HBoxContainer" unique_id=416315421]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("3_qjbl4")
 theme_override_font_sizes/font_size = 16
 vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextBox/MarginContainer/HBoxContainer" unique_id=1228696751]
+layout_mode = 2
+alignment = 2
+
+[node name="NextButton" type="Button" parent="TextBox/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1189005459]
+layout_mode = 2
+text = "Next"

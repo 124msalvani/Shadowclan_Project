@@ -63,6 +63,7 @@ public partial class Story : Node
 
 	public string GetCharacterName(string characterID)
 	{
+		characterID = characterID.ToLower(); // allow case-unsensitivity
 		if (!Characters.ContainsKey(characterID)) {
 			GD.PrintErr($"tried to find name of nonexistent character '{characterID}'");
 			return "IAMERROR";
@@ -72,6 +73,7 @@ public partial class Story : Node
 
 	public Texture2D GetCharacterPortait(string characterID)
 	{
+		characterID = characterID.ToLower();
 		return Characters[characterID]?.Portrait ?? Characters["you"].Portrait;
 	}
 }

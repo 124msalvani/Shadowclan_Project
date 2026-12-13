@@ -11,7 +11,7 @@ public partial class Interactable : Node2D
     {
         ClickArea.InputPickable = true;
         ClickArea.InputEvent += (v, @event, i) => {
-            if (@event.IsActionReleased("Click"))
+            if (@event.IsActionReleased("Click") && !DialogueRunner.Instance.RunningDialogue)
                 OnClicked();
         };
     }

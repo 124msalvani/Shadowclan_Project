@@ -66,9 +66,15 @@ public partial class JSONLoader : Node
 
     public DialogueNode[] GetCharacterDialogueForState(string character, string state)
     {
-        string filePath = $"res://resource/character/{character}/dialogue.json";
-        FileAccess dialogueJson = FileAccess.Open(filePath, FileAccess.ModeFlags.Read);
-        JsonNode obj = JsonNode.Parse(dialogueJson.GetAsText()).AsObject();
-        return DialogueNode.FromJSONArray(obj[state].AsArray());
+        try {
+            string filePath = $"res://resource/character/{character}/dialogue.json";
+            FileAccess dialogueJson = FileAccess.Open(filePath, FileAccess.ModeFlags.Read);
+            JsonNode obj = JsonNode.Parse(dialogueJson.GetAsText()).AsObject();
+            return DialogueNode.FromJSONArray(obj[state].AsArray());
+        } catch (Exception e)
+        {
+            GD.PrintErr($"could not get \"{state}\" dialogue for character \"{character}\", exception: {e}");
+            return [];
+        }
     }
 }
