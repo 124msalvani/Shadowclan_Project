@@ -3,6 +3,7 @@ using System;
 
 public partial class InventoryController : GridContainer
 {
+    //array of \slot elements
     [Export] private InventorySlot[] _slotItems;
 
     //item elements
