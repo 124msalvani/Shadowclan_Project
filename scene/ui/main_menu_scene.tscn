@@ -20,6 +20,7 @@ _creditsButton = NodePath("MenuBg/MainMenu/ButtonManager/VBoxContainer/CreditsBu
 _homeButton = NodePath("MenuBg/OptionsMenu/HomeButton")
 _homeButton1 = NodePath("MenuBg/CreditsMenu/CButtonManager/HomeButton1")
 _exitButton = NodePath("MenuBg/MainMenu/ButtonManager/VBoxContainer/ExitButton")
+GoesTo = "res://scene/room/cabin_one.tscn"
 _mainMenu = NodePath("MenuBg/MainMenu")
 _optionsMenu = NodePath("MenuBg/OptionsMenu")
 _creditsMenu = NodePath("MenuBg/CreditsMenu")

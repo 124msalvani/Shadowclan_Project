@@ -55,6 +55,7 @@ public partial class PauseMenu : Control
     {
         if (@event.IsActionPressed("Pause"))
         {
+            GD.Print("pause input detected");
             TogglePause();
         }
     }

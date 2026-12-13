@@ -1,3 +1,15 @@
+/*******************************************************************/
+/* Filename: InventorySlot.cs */
+/* Author: Jasper Thompson */
+/* Major: GameDev/Animation */
+/* Creation Date: November 29, 2026 */
+/* Last Modified: December 13, 2026 */
+/* Due Date: Decemeber 14, 2026 */
+/* Course: CPSC320-020 */
+/* Professor Name: Professor Jacklitsch */
+/* Assignment: Project 2: Group Project - A Dialogic Adventure */
+/* Purpose: Controls texture of slot icons */
+/*******************************************************************/
 using Godot;
 using System;
 
@@ -5,56 +17,25 @@ public partial class InventorySlot : Control
 {
 	private TextureRect _itemIcon;
 
+    /*
+    Name: _Ready
+    Description: set slot texture
+    Parameters: None
+    Returns: None
+    */
     public override void _Ready()
 	{
 		_itemIcon = GetNode<TextureRect>("SlotItem/SlotIcon");
 	}
 
-	//set slot texture 'collect item'
-	public void SetItem(Texture2D slotTexture)
+    /*
+    Name: SetItem
+    Description: changes texture icon
+    Parameters: Texture2D
+    Returns: None
+    */
+    public void SetItem(Texture2D slotTexture)
 	{
 		_itemIcon.Texture = slotTexture;
-	}
-
-    public override Variant _GetDragData(Vector2 atPosition) //https://docs.godotengine.org/en/stable/classes/class_control.html#class-control-private-method-get-drag-data
-	{
-		//if nothing in slot dont allow drag
-		if(_itemIcon.Texture == null)
-		{
-			return default;
-		}
-
-		//temp preview when grabbing items from slots
-		var itemPreview = new TextureRect //https://docs.godotengine.org/en/stable/classes/class_texturerect.html
-		{
-			Texture = _itemIcon.Texture,
-			ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
-			Size = new Vector2(100, 100)
-		};
-
-		//center the item on the mouse
-		var control = new Control();
-		control.AddChild(itemPreview);
-		itemPreview.Position = -itemPreview.Size / 2;
-		SetDragPreview(control);
-
-		return this;
-	}
-
-	public override bool _CanDropData(Vector2 atPosition, Variant dropData) //https://docs.godotengine.org/en/stable/classes/class_control.html#class-control-private-method-can-drop-data
-	{
-		//only excepts drops if slot
-		return dropData.AsGodotObject() is InventorySlot;
-	}
-
-	public override void _DropData(Vector2 atPosition, Variant dropData) //https://docs.godotengine.org/en/stable/classes/class_control.html#class-control-private-method-drop-data
-	{
-		if (dropData.AsGodotObject() is InventorySlot sourceSlot)
-		{
-			//swap items in slots
-			Texture2D tempTexture = _itemIcon.Texture;
-			_itemIcon.Texture = sourceSlot._itemIcon.Texture;
-			sourceSlot._itemIcon.Texture = tempTexture;
-		}
 	}
 }

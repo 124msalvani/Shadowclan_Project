@@ -47,6 +47,8 @@ offset_top = 589.0
 offset_right = 1153.0
 offset_bottom = 641.0
 theme = ExtResource("2_5gb1p")
+theme_override_fonts/font = ExtResource("3_qjbl4")
+theme_override_font_sizes/font_size = 14
 disabled = true
 
 [node name="TextBox" type="PanelContainer" parent="." unique_id=1875451060]
@@ -86,8 +88,12 @@ autowrap_mode = 3
 
 [node name="VBoxContainer" type="VBoxContainer" parent="TextBox/MarginContainer/HBoxContainer" unique_id=1228696751]
 layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.1
 alignment = 2
 
 [node name="NextButton" type="Button" parent="TextBox/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1189005459]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_qjbl4")
+theme_override_font_sizes/font_size = 17
 text = "Next"
