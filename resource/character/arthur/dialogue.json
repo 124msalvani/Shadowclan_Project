@@ -293,7 +293,7 @@
 	"waiting-for-photo": [
 		{
 			"type": "if",
-			"key": "got-photograph",
+			"key": "got-photo",
 			"value": "true",
 			"then": [
 				{

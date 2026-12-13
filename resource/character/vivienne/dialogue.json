@@ -523,7 +523,7 @@
 						"What should I do next?": [
 							{
 								"type": "if",
-								"key": "got-photograph",
+								"key": "got-photo",
 								"value": "true",
 								"then": [
 									{
