@@ -22,7 +22,7 @@ size = Vector2(247, 280)
 size = Vector2(258, 341)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vmj7y"]
-size = Vector2(114, 58)
+size = Vector2(34, 20)
 
 [node name="Gym" type="Node2D" unique_id=1741983676]
 
@@ -119,7 +119,7 @@ ClickArea = NodePath("Area2D")
 
 [node name="Sprite2D" type="Sprite2D" parent="TicketItem" unique_id=734960206]
 position = Vector2(-1.000061, 3.8146973e-06)
-scale = Vector2(8.062499, 7.1875014)
+scale = Vector2(2.52, 2.52)
 texture = ExtResource("11_xuehf")
 
 [node name="Area2D" type="Area2D" parent="TicketItem" unique_id=1907105089]
