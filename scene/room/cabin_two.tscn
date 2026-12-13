@@ -98,7 +98,9 @@ scale = Vector2(5, 5)
 [node name="Door" parent="LeftDoor" unique_id=1325559725 instance=ExtResource("9_vi07n")]
 position = Vector2(25, 88.8)
 GoesTo = "res://scene/room/cabin_three.tscn"
-isLocked = true
+prerequisiteToOpen = true
+prerequisiteKey = "got-key"
+prerequisiteValue = "true"
 
 [node name="RightDoor" type="Node2D" parent="." unique_id=361467637]
 scale = Vector2(5, 5)

@@ -25,23 +25,27 @@ public partial class Door : Interactable
     private AudioStream _lockedAudio;
 
     [Export]
-    public bool isLocked = false;
+    public bool prerequisiteToOpen = false;
+
+    [Export]
+    public string prerequisiteKey;
+    [Export]
+    public string prerequisiteValue;
 
     public override void OnClicked()
     {
-        GD.Print("Door clicked!");
 
-        if (isLocked)
+        if (prerequisiteToOpen)
         {
-            bool hasKey = Story.Instance.State["got-key"] == "true";
-            if (!hasKey)
+            bool canOpen = Story.Instance.State[prerequisiteKey] == prerequisiteValue;
+            if (!canOpen)
             {
                 OneshotAudio doorSFX = new OneshotAudio();
                 GetTree().Root.AddChild(doorSFX);
                 doorSFX.InitializeObject(_lockedAudio, GlobalPosition, 1000);
                 return;
             }
-            isLocked = false;
+            prerequisiteToOpen = false;
         } 
 
 
