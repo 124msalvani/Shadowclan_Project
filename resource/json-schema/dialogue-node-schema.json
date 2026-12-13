@@ -45,7 +45,7 @@
                     "type": "object",
                     "description": "Kay-value mapping of possible dialogue choices to their outcomes",
                     "minProperties": 2,
-                    "maxProperties": 3,
+                    "maxProperties": 5,
                     "additionalProperties": {
                         "type": "array",
                         "items": { "$ref": "#/$defs/DialogueNode" },
