@@ -3,7 +3,7 @@
 /* Author: Jasper Thompson */
 /* Major: GameDev/Animation */
 /* Creation Date: November 28, 2026 */
-/* Last Modified: November 28, 2026 */
+/* Last Modified: December 9, 2026 */
 /* Due Date: Decemeber 14, 2026 */
 /* Course: CPSC320-020 */
 /* Professor Name: Professor Jacklitsch */
@@ -33,6 +33,9 @@ public partial class MainMenuScene : Control
 
     [Export]
     private Button _exitButton;
+
+    [Export]
+    public string GoesTo { get; set; }
 
     //menu refs
     [Export]
@@ -74,7 +77,11 @@ public partial class MainMenuScene : Control
     */
     public void StartGame()
     {
-        //call for change to train scene
+        if (!string.IsNullOrEmpty(GoesTo))
+        {
+            LoadManager loadManager = GetTree().Root.GetNode<LoadManager>("/root/LoadManager");
+            loadManager.BeginLoadProcess(GoesTo);
+        }
     }
 
     /*

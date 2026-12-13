@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bcsnmleck62uh"]
 
-[ext_resource type="Script" uid="uid://curmrd5xjhrnt" path="res://script/PauseMenu.cs" id="1_cq4tv"]
+[ext_resource type="Script" uid="uid://curmrd5xjhrnt" path="res://script/UI/PauseMenu.cs" id="1_cq4tv"]
 [ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_me6vf"]
 [ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="2_cq4tv"]
 
-[node name="PauseMenu" type="Control" unique_id=2012677213 node_paths=PackedStringArray("_volumeSlider", "_pauseButton", "_quitButton")]
+[node name="PauseMenu" type="Control" unique_id=2012677213 node_paths=PackedStringArray("_volumeSlider", "_resumeButton", "_quitButton")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,7 +13,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_cq4tv")
 _volumeSlider = NodePath("PanelContainer/PauseMenu/HSlider")
-_pauseButton = NodePath("PanelContainer/PauseMenu/ResumeButton")
+_resumeButton = NodePath("PanelContainer/PauseMenu/ResumeButton")
 _quitButton = NodePath("PanelContainer/PauseMenu/HomeButton")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1965843256]
