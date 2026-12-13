@@ -18,7 +18,9 @@ public partial class Item : Interactable
         {
             Story.Instance.State[$"got-{ItemID}"] = "true";
             Sprite.Hide();
-            // TODO: run pickup dialogue from item.json
+
+            ItemData itemData = Story.Instance.Items[ItemID];
+            DialogueRunner.Instance.BeginDialogue(itemData.Pickup);
         }
     }
 }
