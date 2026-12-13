@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://blogqygigo84l" path="res://script/MainMenuScene.cs" id="1_l44du"]
 [ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="2_diqvd"]
+[ext_resource type="Texture2D" uid="uid://doiesu1w5fpqo" path="res://resource/graphic/TerminusLogo.png" id="3_7cmy2"]
 [ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="3_ktfc4"]
 [ext_resource type="AudioStream" uid="uid://beduplam8l4q0" path="res://sound/music/Main_Menu_Music.mp3" id="4_pbhex"]
 
@@ -35,27 +36,34 @@ theme = ExtResource("2_diqvd")
 [node name="MainMenu" type="TextureRect" parent="MenuBg" unique_id=237998006]
 layout_mode = 2
 
+[node name="Sprite2D" type="Sprite2D" parent="MenuBg/MainMenu" unique_id=202679637]
+position = Vector2(569.55566, 175)
+scale = Vector2(0.28703696, 0.28703701)
+texture = ExtResource("3_7cmy2")
+
 [node name="ButtonManager" type="Control" parent="MenuBg/MainMenu" unique_id=836762208]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -2.0
+offset_bottom = -2.0
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MenuBg/MainMenu/ButtonManager" unique_id=1463982760]
 layout_mode = 1
-anchors_preset = 8
+anchors_preset = 7
 anchor_left = 0.5
-anchor_top = 0.5
+anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 0.5
+anchor_bottom = 1.0
 offset_left = -189.5
-offset_top = -25.0
+offset_top = -311.0
 offset_right = 189.5
-offset_bottom = 231.0
+offset_bottom = -55.0
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
 theme_override_constants/separation = 14
 alignment = 1
 
@@ -201,18 +209,28 @@ layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
-offset_left = 14.0
+offset_left = 1.0
 offset_top = -208.0
-offset_right = 329.0
+offset_right = 422.0
 offset_bottom = 269.0
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 23
-text = "Willow -
-Maggie -
-Nina - 
-Ryan - 
-Jasper - "
+text = "Willow - Lead Programmer,
+JSON format designer
+and implementor
+
+Maggie - Lead Artist
+
+Nina - Story Writer, 
+Dialogue Helper
+
+Ryan - Characrter 
+Movement Implementor, 
+Sound design
+
+Jasper - Menu and 
+Inventory programmer"
 
 [node name="CreditLabel" type="Label" parent="MenuBg/CreditsMenu/CButtonManager" unique_id=1480322532]
 layout_mode = 1
@@ -221,16 +239,25 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -203.0
-offset_top = -206.0
-offset_right = 202.0
-offset_bottom = 94.0
+offset_left = -180.5
+offset_top = -215.0
+offset_right = 255.5
+offset_bottom = 145.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 23
 text = "Music: 
-UI Kit: "
+'Uncertainty' by
+Arthur Vyncke
+'Light between us' by
+Abstract Aprils
+SFX: 
+'rattinling-door' from pixabay 
+'door_open' from
+'item_get' from
+UI Kit: Arena Ticket from
+CSAF on itch.io"
 
 [node name="PlayLabel" type="Label" parent="MenuBg/CreditsMenu/CButtonManager" unique_id=75989392]
 layout_mode = 1
@@ -239,15 +266,20 @@ anchor_left = 1.0
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = -329.0
+offset_left = -305.0
 offset_top = -207.0
-offset_right = -14.0
+offset_right = 27.0
 offset_bottom = 270.0
 grow_horizontal = 0
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("3_ktfc4")
 theme_override_font_sizes/font_size = 23
-text = "How to PLay?"
+text = "How to Play:
+- Use the mouse to 
+move around scenes
+- Click to interact
+with items and
+passengers"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1668746322]
 stream = ExtResource("4_pbhex")
