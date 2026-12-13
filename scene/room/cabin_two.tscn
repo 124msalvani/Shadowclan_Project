@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://cx3rsm1qth6qr" path="res://resource/graphic/arthur.png" id="6_gibfj"]
 [ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="7_uj3ex"]
 [ext_resource type="Texture2D" uid="uid://bv57j20dk7b0j" path="res://resource/graphic/elias.png" id="8_qh5mv"]
-[ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/door.tscn" id="9_vi07n"]
+[ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/interactable/door.tscn" id="9_vi07n"]
 [ext_resource type="Script" uid="uid://bwsjtrxoeh2hh" path="res://script/Interactable/Interactable.cs" id="10_6452k"]
 [ext_resource type="Script" uid="uid://c8klifnskucor" path="res://script/Interactable/Item.cs" id="11_m23cj"]
 [ext_resource type="Texture2D" uid="uid://2v282w54jatb" path="res://resource/item/key/portrait.png" id="12_44xa3"]
@@ -97,7 +97,7 @@ scale = Vector2(5, 5)
 
 [node name="Door" parent="LeftDoor" unique_id=1325559725 instance=ExtResource("9_vi07n")]
 position = Vector2(25, 88.8)
-GoesTo = "res://scene/cabin_three.tscn"
+GoesTo = "res://scene/room/cabin_three.tscn"
 isLocked = true
 
 [node name="RightDoor" type="Node2D" parent="." unique_id=361467637]
@@ -105,7 +105,7 @@ scale = Vector2(5, 5)
 
 [node name="Door" parent="RightDoor" unique_id=90033467 instance=ExtResource("9_vi07n")]
 position = Vector2(312, 88.8)
-GoesTo = "res://scene/prototype.tscn"
+GoesTo = "res://scene/room/cabin_one.tscn"
 
 [node name="KeyInteractable" type="Node2D" parent="." unique_id=178998329 node_paths=PackedStringArray("Sprite", "ClickArea")]
 position = Vector2(256, 618)

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cxb7yovk0p4p1"]
 
-[ext_resource type="Script" uid="uid://dx7ge3cip5bod" path="res://script/DialogueInterface.cs" id="1_0hlbv"]
+[ext_resource type="Script" uid="uid://dx7ge3cip5bod" path="res://script/UI/DialogueInterface.cs" id="1_0hlbv"]
 [ext_resource type="Theme" uid="uid://jugdbuwayyf5" path="res://uikit/arena-ticket/pixel/theme_pixel.tres" id="1_ucdm4"]
 [ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="2_e31s7"]
 

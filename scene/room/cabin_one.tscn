@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bq1dbjog5a25s" path="res://scene/interactable/interactable.tscn" id="4_fca7t"]
 [ext_resource type="Texture2D" uid="uid://cx3rsm1qth6qr" path="res://resource/graphic/arthur.png" id="5_54cmg"]
 [ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="6_etdxq"]
-[ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/door.tscn" id="8_5rs4h"]
+[ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/interactable/door.tscn" id="8_5rs4h"]
 [ext_resource type="Script" uid="uid://bwsjtrxoeh2hh" path="res://script/Interactable/Interactable.cs" id="9_7j0t0"]
 [ext_resource type="Script" uid="uid://c8klifnskucor" path="res://script/Interactable/Item.cs" id="10_3t06i"]
 [ext_resource type="Texture2D" uid="uid://dlvwh2or66u14" path="res://resource/item/ticket/portrait.png" id="11_xuehf"]

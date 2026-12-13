@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://buvipb4b0iy8n"]
 
-[ext_resource type="Script" uid="uid://bfuk2mxyhutr" path="res://script/LoadingScreen.cs" id="1_126je"]
+[ext_resource type="Script" uid="uid://bfuk2mxyhutr" path="res://script/Load/LoadingScreen.cs" id="1_126je"]
 
 [sub_resource type="Animation" id="Animation_126je"]
 resource_name = "FadeIn"
