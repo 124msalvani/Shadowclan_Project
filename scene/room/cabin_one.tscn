@@ -97,7 +97,7 @@ scale = Vector2(5, 5)
 
 [node name="Door" parent="LeftDoor" unique_id=1325559725 instance=ExtResource("8_5rs4h")]
 position = Vector2(25, 88.8)
-GoesTo = "res://scene/cabin_two.tscn"
+GoesTo = "res://scene/room/cabin_two.tscn"
 
 [node name="RightDoor" type="Node2D" parent="." unique_id=1452273461]
 scale = Vector2(5, 5)
