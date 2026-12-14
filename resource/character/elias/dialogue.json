@@ -425,7 +425,7 @@
 			"then": [
 				{
 					"type":"if",
-					"key": "authur-state",
+					"key": "arthur-state",
 					"value": "final-interaction",
 					"then": [
 						{
