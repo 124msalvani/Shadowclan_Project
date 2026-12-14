@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://bwsjtrxoeh2hh" path="res://script/Interactable/Interactable.cs" id="9_7j0t0"]
 [ext_resource type="Script" uid="uid://c8klifnskucor" path="res://script/Interactable/Item.cs" id="10_3t06i"]
 [ext_resource type="Texture2D" uid="uid://dlvwh2or66u14" path="res://resource/item/ticket/portrait.png" id="11_xuehf"]
+[ext_resource type="PackedScene" uid="uid://bcsnmleck62uh" path="res://scene/ui/pause_menu.tscn" id="12_l2duu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
@@ -127,3 +128,8 @@ texture = ExtResource("11_xuehf")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TicketItem/Area2D" unique_id=662160813]
 position = Vector2(-1, 0)
 shape = SubResource("RectangleShape2D_vmj7y")
+
+[node name="GUI" type="CanvasLayer" parent="." unique_id=949925054]
+
+[node name="PauseMenu" parent="GUI" unique_id=2012677213 instance=ExtResource("12_l2duu")]
+visible = false

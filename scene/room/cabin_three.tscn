@@ -14,6 +14,7 @@
 [ext_resource type="Script" uid="uid://c8klifnskucor" path="res://script/Interactable/Item.cs" id="11_hrmkm"]
 [ext_resource type="Texture2D" uid="uid://yufxb7trifs1" path="res://resource/item/manifest/portrait.png" id="11_yxerb"]
 [ext_resource type="Texture2D" uid="uid://cbhqff87s1pyo" path="res://resource/item/photo/portrait.png" id="12_m1ujj"]
+[ext_resource type="PackedScene" uid="uid://bcsnmleck62uh" path="res://scene/ui/pause_menu.tscn" id="15_yxerb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
 size = Vector2(54.3974, 25.895767)
@@ -154,3 +155,8 @@ texture = ExtResource("12_m1ujj")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PhotoItem/Area2D" unique_id=804483360]
 position = Vector2(1.5, 0.5)
 shape = SubResource("RectangleShape2D_6452k")
+
+[node name="GUI" type="CanvasLayer" parent="." unique_id=667508072]
+
+[node name="PauseMenu" parent="GUI" unique_id=2012677213 instance=ExtResource("15_yxerb")]
+visible = false
