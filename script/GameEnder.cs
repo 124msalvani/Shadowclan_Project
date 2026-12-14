@@ -6,6 +6,7 @@ using System;
 
 public partial class GameEnder : CanvasLayer
 {
+    [Export] AnimationPlayer AnimationPlayer;
     public override void _Ready()
     {
         Story.Instance.StateChanged += (key, value) => {
@@ -17,5 +18,6 @@ public partial class GameEnder : CanvasLayer
     void WinGame()
     {
         GD.Print("WON GAME");
+        AnimationPlayer.Play("fade_in");
     }
 }
