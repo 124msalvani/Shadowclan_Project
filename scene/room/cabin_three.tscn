@@ -107,9 +107,12 @@ prerequisiteToOpen = true
 prerequisiteKey = "vivienne-state"
 prerequisiteValue = "finished"
 
-[node name="ManifestItem" parent="." unique_id=338769790 instance=ExtResource("10_7mo3x")]
+[node name="ManifestItem" parent="." unique_id=338769790 node_paths=PackedStringArray("Sprite", "ClickArea") instance=ExtResource("10_7mo3x")]
 position = Vector2(1409.9999, 539.99994)
 scale = Vector2(5, 5)
+ItemID = "manifest"
+Sprite = NodePath("Sprite2D")
+ClickArea = NodePath("Area2D")
 
 [node name="Sprite2D" type="Sprite2D" parent="ManifestItem" unique_id=256968322]
 scale = Vector2(0.67500305, 0.67500305)
