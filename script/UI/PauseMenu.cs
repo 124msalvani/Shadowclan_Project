@@ -70,6 +70,8 @@ public partial class PauseMenu : Control
     {
         if (GetTree().Paused == false)
         {
+            if (DialogueRunner.Instance.RunningDialogue) // do not allow pause during dialogue
+                return;
             this.Visible = true;
             ProcessMode = ProcessModeEnum.WhenPaused;
             GetTree().Paused = true;
@@ -105,6 +107,6 @@ public partial class PauseMenu : Control
     public void ReturnToMainMenu()
     {
         TogglePause();
-        GetTree().ChangeSceneToFile("res://Scenes/MainMenu.tscn");
+        GetTree().ChangeSceneToFile("res://scene/ui/main_menu_scene.tscn");
     }
 }
