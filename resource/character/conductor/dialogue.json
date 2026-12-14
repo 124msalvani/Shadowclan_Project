@@ -592,6 +592,11 @@
                         "type": "update",
                         "key": "conductor-state",
                         "value": "finished"
+                    },
+                    {
+                        "type": "update",
+                        "key": "game-won",
+                        "value": "true"
                     }
                 ]
             }
