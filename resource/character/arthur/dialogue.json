@@ -1,6 +1,11 @@
 {
 	"first-meeting": [
 		{
+			"type": "update",
+			"key": "met-arthur",
+			"value": "true"
+		},
+		{
 			"type": "msg",
 			"spkr": "you",
 			"msg": "What...? Where am I...?"

@@ -1,6 +1,11 @@
 {
 	"first-meeting": [
 		{
+			"type": "update",
+			"key": "met-vivienne",
+			"value": "true"
+		},
+		{
 			"type": "msg",
 			"spkr": "vivienne",
 			"alias": "Mysterious Passenger",

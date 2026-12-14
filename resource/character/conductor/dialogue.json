@@ -1,6 +1,11 @@
 {
     "first-meeting": [
         {
+            "type": "update",
+            "key": "met-conductor",
+            "value": "true"
+        },
+        {
             "type" : "if",
             "key" : "vivienne-state",
             "value" : "finished",
