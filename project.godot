@@ -25,6 +25,7 @@ Story="*uid://bcje1xdo2q8uo"
 LoadManager="*uid://c7ck6uqkqqy78"
 InventoryGui="*uid://cc3t33dbwl50r"
 DialogueRunner="*uid://dcxx2qr4ev1nx"
+GameEnder="*uid://ps2pmeiyjlrw"
 
 [display]
 
