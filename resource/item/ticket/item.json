@@ -17,9 +17,23 @@
             "msg": "Compartment 03...Strange, there's no destination listed."
         },
         {
-            "type": "msg",
-            "spkr": "you",
-            "msg": "Perhaps Arthur knows who it belongs to."
+            "type": "if",
+            "key": "met-arthur",
+            "value": "true",
+            "then": [
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Perhaps Arthur knows who it belongs to."
+                }
+            ],
+            "else": [
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Perhaps that old man knows who it belongs to."
+                }
+            ]
         }
     ]
 }

@@ -1,6 +1,8 @@
 {
+    "game-won": "false",
     "met-arthur": "false",
     "met-conductor": "false",
     "met-elias": "false",
-    "met-vivienne": "false"
+    "met-vivienne": "false",
+    "elias-mentioned-key": "false"
 }

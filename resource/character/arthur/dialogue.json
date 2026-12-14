@@ -6,9 +6,16 @@
 			"value": "true"
 		},
 		{
-			"type": "msg",
-			"spkr": "you",
-			"msg": "What...? Where am I...?"
+			"type": "if",
+			"key": "got-ticket",
+			"value": "false",
+			"then": [
+				{
+					"type": "msg",
+					"spkr": "you",
+					"msg": "What...? Where am I...?"
+				}
+			]
 		},
 		{
 			"type": "msg",

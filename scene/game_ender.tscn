@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ps2pmeiyjlrw"]
+
+[ext_resource type="Script" uid="uid://dp0n2553de828" path="res://script/GameEnder.cs" id="1_te0ev"]
+
+[node name="GameEnder" type="CanvasLayer" unique_id=1706463554]
+script = ExtResource("1_te0ev")

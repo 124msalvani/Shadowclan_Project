@@ -4,7 +4,7 @@
     "pickup": [
         {
             "type": "narration",
-            "msg": "Got Photo"
+            "msg": "It's a photo of you and an old man."
         },
         {
             "type": "msg",
@@ -17,9 +17,38 @@
             "msg": "I don't remember this being taken."
         },
         {
-            "type": "msg",
-            "spkr": "you",
-            "msg": "Maybe Arthur knows something about this."
+            "type": "if",
+            "key": "met-arthur",
+            "value": "true",
+            "then": [
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "And that old man looks like Arthur."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Maybe he can tell me something about this."
+                }
+            ],
+            "else": [
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "And that old man looks familiar..."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Didn't I see him in cabin one?"
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "I should probably say hello to him already."
+                }
+            ]
         }
     ]
 }
