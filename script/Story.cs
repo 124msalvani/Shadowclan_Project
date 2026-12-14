@@ -51,7 +51,7 @@ public partial class Story : Node
 			Characters.Add(characterId, cProfile);
 			State.Add($"{characterId}-state", cProfile.InitialState);
 		}
-		string[] itemIds = ["key", "photo", "ticket"];
+		string[] itemIds = ["key", "photo", "ticket", "manifest"];
 		foreach (string itemId in itemIds) {
 			ItemData iData = JSONLoader.Instance.GetItemData(itemId);
 			Items.Add(itemId, iData);

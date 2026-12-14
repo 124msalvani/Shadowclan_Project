@@ -10,7 +10,9 @@
 [ext_resource type="Texture2D" uid="uid://dducunsg1avjf" path="res://resource/graphic/vivienne.png" id="8_7hmyn"]
 [ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/interactable/door.tscn" id="9_3nstl"]
 [ext_resource type="Script" uid="uid://bwsjtrxoeh2hh" path="res://script/Interactable/Interactable.cs" id="10_7hmyn"]
+[ext_resource type="PackedScene" uid="uid://3op67t7p81sf" path="res://scene/interactable/item.tscn" id="10_7mo3x"]
 [ext_resource type="Script" uid="uid://c8klifnskucor" path="res://script/Interactable/Item.cs" id="11_hrmkm"]
+[ext_resource type="Texture2D" uid="uid://yufxb7trifs1" path="res://resource/item/manifest/portrait.png" id="11_yxerb"]
 [ext_resource type="Texture2D" uid="uid://cbhqff87s1pyo" path="res://resource/item/photo/portrait.png" id="12_m1ujj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
@@ -21,6 +23,9 @@ size = Vector2(247, 280)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_70jle"]
 radius = 83.00603
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_61y8j"]
+size = Vector2(9.600037, 11.200012)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6452k"]
 size = Vector2(29, 27)
@@ -101,6 +106,23 @@ GoesTo = "res://scene/room/cabin_four.tscn"
 prerequisiteToOpen = true
 prerequisiteKey = "vivienne-state"
 prerequisiteValue = "finished"
+
+[node name="ManifestItem" parent="." unique_id=338769790 node_paths=PackedStringArray("Sprite", "ClickArea") instance=ExtResource("10_7mo3x")]
+position = Vector2(1409.9999, 539.99994)
+scale = Vector2(5, 5)
+ItemID = "manifest"
+Sprite = NodePath("Sprite2D")
+ClickArea = NodePath("Area2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="ManifestItem" unique_id=256968322]
+scale = Vector2(0.67500305, 0.67500305)
+texture = ExtResource("11_yxerb")
+
+[node name="Area2D" type="Area2D" parent="ManifestItem" unique_id=1814641671]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ManifestItem/Area2D" unique_id=42869482]
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_61y8j")
 
 [node name="RightDoor" type="Node2D" parent="." unique_id=1591150854]
 scale = Vector2(5, 5)
