@@ -6,6 +6,8 @@
 [ext_resource type="AudioStream" uid="uid://dyc5g7p7u325m" path="res://sound/music/Ambient_Music.mp3" id="4_w0kx7"]
 [ext_resource type="Texture2D" uid="uid://bsw62youxo87q" path="res://resource/graphic/conductor.png" id="7_jn8gq"]
 [ext_resource type="PackedScene" uid="uid://b43hjicjopyqc" path="res://scene/interactable/character.tscn" id="7_m5yd4"]
+[ext_resource type="PackedScene" uid="uid://bcsnmleck62uh" path="res://scene/ui/pause_menu.tscn" id="8_ma3a0"]
+[ext_resource type="Texture2D" uid="uid://bim6k3q52h270" path="res://resource/graphic/win-screen.png" id="9_2sbim"]
 [ext_resource type="PackedScene" uid="uid://upnlsjskaj26" path="res://scene/interactable/door.tscn" id="9_ge0gb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lm58m"]
@@ -78,3 +80,11 @@ texture = ExtResource("7_jn8gq")
 position = Vector2(-994.99994, 135.00003)
 scale = Vector2(0.99999976, 0.99999976)
 shape = SubResource("RectangleShape2D_2s8xn")
+
+[node name="GUI" type="CanvasLayer" parent="." unique_id=1795716057]
+
+[node name="PauseMenu" parent="GUI" unique_id=2012677213 instance=ExtResource("8_ma3a0")]
+visible = false
+
+[node name="WinScreen" type="Sprite2D" parent="GUI" unique_id=1329418658]
+texture = ExtResource("9_2sbim")
