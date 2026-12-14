@@ -4,17 +4,35 @@
     "pickup": [
         {
             "type": "narration",
-            "msg": "Got Key"
-        },
-           {
-            "type": "msg",
-            "spkr": "you",
-            "msg": "03... This must be the key Elias mentioned."
+            "msg": "It's a key."
         },
         {
-            "type": "msg",
-            "spkr": "you",
-            "msg": "Let's see what's inside that compartment."
+            "type": "narration",
+            "msg": "Engraved on the key is the number 03."
+        },
+        {
+            "type": "if",
+            "key": "elias-mentioned-key",
+            "value": "true",
+            "then": [
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "03... This must be the key Elias mentioned."
+                },
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Let's see what's inside that compartment."
+                }
+            ],
+            "else": [
+                {
+                    "type": "msg",
+                    "spkr": "you",
+                    "msg": "Wonder what it leads to..."
+                }
+            ]
         }
     ]
 }

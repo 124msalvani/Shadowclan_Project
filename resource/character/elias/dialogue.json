@@ -358,6 +358,11 @@
 								"msg": "There might be a spare in the service drawer near the counter."
 							},
 							{
+								"type": "update",
+								"key": "elias-mentioned-key",
+								"value": "true"
+							},
+							{
 								"type": "msg",
 								"spkr": "elias",
 								"msg": "Not that I'm suggesting you should open it!"

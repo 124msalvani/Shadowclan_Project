@@ -4,7 +4,15 @@
     "pickup": [
         {
             "type": "narration",
-            "msg": "It's some sort of passenger manifest..."
+            "msg": "It's a passenger manifest."
+        },
+        {
+            "type": "narration",
+            "msg": "Arthur Whitmore, Elias Mercer, Vivienne Vale..."
+        },
+        {
+            "type": "narration",
+            "msg": "The passenger from Compartment 03 has had their name blacked out."
         }
     ]
 }
