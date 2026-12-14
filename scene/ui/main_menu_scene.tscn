@@ -6,7 +6,7 @@
 [ext_resource type="FontFile" uid="uid://cemjpl68ll4h7" path="res://uikit/arena-ticket/font/Retro Gaming.ttf" id="3_ktfc4"]
 [ext_resource type="AudioStream" uid="uid://beduplam8l4q0" path="res://sound/music/Main_Menu_Music.mp3" id="4_pbhex"]
 
-[node name="MainMenuScene" type="Control" unique_id=1306167864 node_paths=PackedStringArray("_startButton", "_optionsButton", "_creditsButton", "_homeButton", "_homeButton1", "_exitButton", "_mainMenu", "_optionsMenu", "_creditsMenu")]
+[node name="MainMenuScene" type="Control" unique_id=1306167864 node_paths=PackedStringArray("_startButton", "_optionsButton", "_creditsButton", "_homeButton", "_homeButton1", "_exitButton", "_mainMenu", "_optionsMenu", "_creditsMenu", "_volumeSlider")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -24,6 +24,7 @@ GoesTo = "res://scene/room/cabin_one.tscn"
 _mainMenu = NodePath("MenuBg/MainMenu")
 _optionsMenu = NodePath("MenuBg/OptionsMenu")
 _creditsMenu = NodePath("MenuBg/CreditsMenu")
+_volumeSlider = NodePath("MenuBg/OptionsMenu/HSlider")
 
 [node name="MenuBg" type="PanelContainer" parent="." unique_id=694249732]
 layout_mode = 1
