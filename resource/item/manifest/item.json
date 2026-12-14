@@ -1,0 +1,10 @@
+{
+    "name": "Manifest",
+    "desc": "<description>",
+    "pickup": [
+        {
+            "type": "narration",
+            "msg": "It's some sort of passenger manifest..."
+        }
+    ]
+}
